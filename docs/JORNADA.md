@@ -1,0 +1,68 @@
+# Jornada
+
+As datas vêm do histórico do git, que começa em 14/07/2026 com um app que já importava arquivos, mostrava um painel e acompanhava investimentos.
+
+Antes de começar a construir, pesquisei os apps que já existiam e os gráficos que eles mostravam.
+
+## 1. Fazer os arquivos baterem (14 a 17/07)
+
+**Problema.** Fatura em PDF com duas colunas, compras internacionais em formato próprio e estornos escritos de duas maneiras.
+
+**O que quebrou.** O leitor supunha que a coluna da direita começava sempre no mesmo ponto da página. O banco a desloca entre uma página e outra, e linhas inteiras sumiam: 19 lançamentos em uma única fatura.
+
+**O que ficou.** O divisor de colunas passou a ser detectado página a página. Depois da correção dos estornos, as 22 faturas que declaram um total passaram a fechar com diferença zero.
+
+No mesmo período entraram a importação do Splitwise e o controle de empréstimos parcelados entre pessoas.
+
+## 2. Grupos, produção e renda passiva (20 a 22/07)
+
+- Divisão em grupo, com simplificação de quem paga quem.
+- Preparação para Postgres e produção.
+- Score próprio para fundos imobiliários. Rodar o score de ações em um FII dava nota baixa por falta de dado, já que fundo não tem lucro nem dívida/EBITDA.
+- Preço médio reconstruído a partir da movimentação exportada da B3.
+- Indicadores de retorno sobre os proventos.
+
+## 3. De uma pessoa para várias (23 a 26/07)
+
+**Problema.** O app tinha sido pensado com espaço para vários usuários, mas parte das tabelas não tinha dono.
+
+**O diagnóstico.** Um documento de produto e uma spec técnica listaram as lacunas. Uma delas: a análise mensal feita por IA era gravada sem filtrar por usuário, então duas pessoas disputariam o mesmo registro.
+
+**O que ficou.** Cadastro por convite, isolamento por usuário coberto por testes, consentimento versionado e exclusão de conta que apaga os dados.
+
+## 4. Mais fontes (06 a 09/08)
+
+- Extrato de cartão benefício lido a partir de foto, porque o app da operadora não exporta arquivo.
+- Novos formatos de relatório da B3.
+- Complemento da carteira com o relatório da corretora, para fundos que a B3 não custodia.
+- Registro das linhas do Splitwise já importadas, para elas não voltarem como pendentes.
+
+## 5. Reescrever a divisão (10 a 14/08)
+
+**Problema.** O saldo do app não batia com o do Splitwise.
+
+**O que aconteceu.** A primeira explicação apontava um acerto de grupo "vazando" para o saldo entre duas pessoas. Ao investigar o banco, apareceu outra coisa: cada gasto de grupo era gravado duas vezes, e o suposto vazamento era o que quitava a segunda cópia. A diferença para o Splitwise vinha de despesas que faltavam.
+
+**O que ficou.** Um único registro de divisão, em que "duas pessoas" é um grupo de dois. Depois vieram a despesa provisória (lançada antes de a fatura fechar e casada com ela depois) e a conexão entre duas contas, em que o gasto lançado por uma aparece para a outra.
+
+Em 14/08 o app também passou a reconhecer banco e tipo de arquivo pelo conteúdo, sem exigir um nome padronizado.
+
+## 6. Onde pôr o próximo dinheiro (25/09)
+
+- Convite por e-mail.
+- "Onde aportar": score mínimo, preço-teto e peso-alvo escolhidos por quem usa, mais a projeção com juros compostos.
+- Correção na leitura dos dados da CVM: empresas que chamam o pagamento de dividendos por outro nome ficavam sem quase todos os indicadores.
+- Triagem de ativos novos, rodando em segundo plano.
+
+## O que ainda falta
+
+- A leitura dos arquivos da CVM acontece dentro da requisição e segura o servidor por dezenas de segundos no preenchimento da carteira.
+- A janela de oito anos subestima há quanto tempo uma empresa paga dividendos.
+- Só os balanços anuais são lidos.
+- Sincronização automática com bancos foi adiada de propósito. Depende de um agregador de Open Finance, que tem custo.
+
+### Como priorizo
+
+Comparo o impacto nas minhas metas com o esforço de desenvolvimento. Hoje uma delas é não investir muito dinheiro no projeto, então a sincronização com bancos fica para depois.
+
+O próximo item é a janela de anos de dividendos. Com oito anos de dados da CVM, o pilar Consistência do score não passa de 60 em 100.

@@ -1,0 +1,65 @@
+# Aprendizados
+
+## 1. Tenha um número para conferir
+
+O leitor de faturas parecia funcionar. Para saber se funcionava mesmo, dá para comparar a soma do que ele lê com o total que a própria fatura declara. Depois de recuperar os lançamentos perdidos entre as colunas, ainda sobravam diferenças, de centavos a milhares de reais. Todas tinham a mesma causa: o estorno com o sinal de menos separado do número, importado como despesa.
+
+Vale para qualquer importação: procure no arquivo um total que sirva de prova.
+
+## 2. Um padrão de texto engana fácil
+
+`16/06` pode ser a parcela 16 de 6 (impossível) ou o dia 16 de junho. Nas descrições reais, 267 casavam com o formato de parcela e só 57 eram parcelas. O resto era PIX com a data no texto.
+
+A regra final exige várias coisas ao mesmo tempo: pelo menos duas ocorrências, mesma data de compra, mesmo valor e números de parcela sem repetição.
+
+## 3. Mostrar a empresa errada é pior que não mostrar nada
+
+Para ir do código da ação aos balanços na CVM, o app compara nomes de empresas. Dois erros desse tipo apareceram: a Taesa apontando para outra companhia, e o código da Energisa apontando para a Engie.
+
+Hoje existe uma lista curta de correspondências conferidas à mão, com prioridade sobre a comparação automática, e um teste que impede a Energisa de voltar a apontar para a Engie.
+
+## 4. Dado oficial também tem sotaque
+
+O app procurava no fluxo de caixa uma linha com "pagamento" e "dividendo". Algumas empresas escrevem "Pagamento de Proventos". Sem essa linha, 7 dos 10 indicadores sumiam e a confiança do score caía para 30%.
+
+Ampliar a busca trouxe de 24 a 31 empresas por ano para dentro, e nenhuma perdeu dado na conferência dos balanços de 2023 a 2025.
+
+## 5. "Não se aplica" é diferente de zero
+
+Banco não tem dívida/EBITDA que faça sentido. Se o score tratasse o campo vazio como zero, o setor inteiro sairia punido. O indicador ausente sai da conta e o peso se redistribui entre os que existem.
+
+Isso cria outro risco: uma nota alta calculada com poucos dados. Por isso há um segundo número, a confiança, que mostra quanto da análise está preenchida.
+
+## 6. A primeira explicação pode estar errada
+
+O saldo não batia e havia um culpado convincente: um pagamento contado no lugar errado. O plano de correção chegou a ser escrito. A investigação no banco mostrou que remover o "erro" faria dívidas já pagas voltarem, porque o problema era o mesmo gasto gravado duas vezes.
+
+O plano foi revisado, com a descoberta registrada no topo do documento. A migração só podia rodar depois de uma conferência em que cada centavo estivesse explicado.
+
+## 7. Antes de convidar alguém, liste o que pode vazar
+
+A spec multiusuário começou por um diagnóstico do que já existia. Apareceram tabelas sem dono, um mês de referência que só podia existir uma vez no banco inteiro e uma análise por IA que dois usuários acabariam compartilhando.
+
+## 8. Dá para compartilhar sem abrir o banco do outro
+
+Para duas pessoas verem o mesmo gasto, a saída óbvia era um registro compartilhado. A escolhida foi outra: cada conta guarda a própria linha, e uma cópia é criada do outro lado depois que a conexão é aceita. Nenhuma consulta lê dados de outra pessoa, e apagar uma conta continua simples.
+
+## 9. O servidor tem limites que o notebook não mostra
+
+- Em uma instância de 512 MB, dois processos carregando pandas e o leitor de PDF não cabem. Ficou um, com threads.
+- O tempo limite padrão de 30 segundos mataria a leitura dos arquivos da CVM. Subiu para 120.
+- A triagem de ativos passaria até disso, então roda em segundo plano.
+- Com SQLite em disco temporário, cada publicação apagaria os dados.
+- O app se recusa a subir em produção com a chave secreta de exemplo.
+
+## 10. Ferramenta aplica regra, recomendação é outra coisa
+
+O câmbio mostra onde a cotação está na faixa dos últimos 90 dias. O planejador de aporte usa o score mínimo, o preço-teto e o peso-alvo que a pessoa definiu. As telas dizem que não é recomendação de investimento.
+
+## 11. Regra escrita vira teste
+
+São 87 regras numeradas, cada uma marcada como confirmada no código ou apenas deduzida, e os números aparecem nas mensagens de commit. A suíte roda em um banco descartável.
+
+## 12. Construir com IA: testar antes de avançar
+
+Dos 77 commits, 71 têm o Claude como coautor. Eu não fazia revisão de código. Mas toda funcionalidade era testada antes de eu partir para melhorias ou para uma nova.
