@@ -54,15 +54,25 @@ Em 14/08 o app também passou a reconhecer banco e tipo de arquivo pelo conteúd
 - Correção na leitura dos dados da CVM: empresas que chamam o pagamento de dividendos por outro nome ficavam sem quase todos os indicadores.
 - Triagem de ativos novos, rodando em segundo plano.
 
-## O que ainda falta
+## 7. Mais anos de dividendos (30/11)
 
-- A leitura dos arquivos da CVM acontece dentro da requisição e segura o servidor por dezenas de segundos no preenchimento da carteira.
-- A janela de oito anos subestima há quanto tempo uma empresa paga dividendos.
-- Só os balanços anuais são lidos.
-- Sincronização automática com bancos foi adiada de propósito. Depende de um agregador de Open Finance, que tem custo.
+**Problema.** Com oito anos de balanços, o pilar Consistência do score não passava de 60 em 100.
 
-### Como priorizo
+**O que mudou.** O app passou a ler 11 anos, e o teto do pilar foi para 85. No caminho apareceu outro erro: o crescimento e o dividendo médio "de 5 anos" usavam todos os anos lidos. Agora olham 5.
 
-Comparo o impacto nas minhas metas com o esforço de desenvolvimento. Hoje uma delas é não investir muito dinheiro no projeto, então a sincronização com bancos fica para depois.
+**O que o teste mostrou.** Em 9 empresas, o pilar subiu só 5 pontos, porque nenhuma tinha passado os últimos 10 anos sem reduzir o valor pago. A correção dos indicadores de 5 anos pesou mais: num cálculo aproximado, a nota final variou de 2,9 pontos para baixo a 6,6 para cima.
 
-O próximo item é a janela de anos de dividendos. Com oito anos de dados da CVM, o pilar Consistência do score não passa de 60 em 100.
+**O preço.** Num computador local, a busca de 9 ativos foi de 12–13 para 16–20 segundos, e a de um ativo sozinho, de 32 para 40–43.
+
+## Now, next, later
+
+Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
+
+| Quando | Item | Por que importa | Esforço |
+|---|---|---|---|
+| **Now** | Acelerar a busca de um ativo | Leva cerca de 40 segundos | Pequeno: reaproveitar a leitura em lote |
+| **Next** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
+| **Later** | Ler os balanços trimestrais | Hoje só entram os anuais | Maior: somar os últimos 12 meses |
+| **Later** | Sincronizar com os bancos | Hoje os arquivos são enviados à mão | Tem custo: depende de um agregador de Open Finance |
+
+Uma limitação continua: o app conta no máximo 11 anos pagando dividendos, e a nota máxima desse item pede 20.

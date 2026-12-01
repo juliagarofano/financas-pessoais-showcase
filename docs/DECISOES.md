@@ -34,8 +34,8 @@ Cada decisão com o motivo e o preço.
 
 ## 7. Ler cada arquivo da CVM uma vez para a carteira toda
 
-**Motivo:** o custo cresce com o número de arquivos, e consultar um ativo por vez repetia a leitura. A carteira inteira passou a levar de 30 a 40 segundos, contra cerca de 15 segundos por ativo.
-**Preço:** a leitura ainda acontece dentro da requisição.
+**Motivo:** o custo cresce com o número de arquivos, e consultar um ativo por vez repete a leitura. Numa medição local com 11 anos de balanços (novembro de 2026), 9 ativos juntos levaram de 16 a 20 segundos, e um ativo sozinho, de 40 a 43.
+**Preço:** a leitura ainda acontece dentro da requisição, e a busca de um ativo ainda não usa o caminho em lote.
 
 ## 8. Provedor de IA escolhido por variável de ambiente
 
@@ -54,7 +54,7 @@ Cada decisão com o motivo e o preço.
 
 ## 11. Cache da CVM fora da pasta sincronizada
 
-**Motivo:** cerca de 100 MB de arquivos não precisam ir para a nuvem pessoal.
+**Motivo:** cerca de 130 MB de arquivos não precisam ir para a nuvem pessoal.
 **Preço:** em produção é preciso apontar um disco persistente, ou o download se repete a cada reinício.
 
 ## 12. Um único registro para despesas divididas
