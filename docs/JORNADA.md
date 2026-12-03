@@ -58,11 +58,33 @@ Em 14/08 o app também passou a reconhecer banco e tipo de arquivo pelo conteúd
 
 **Problema.** Com oito anos de balanços, o pilar Consistência do score não passava de 60 em 100.
 
-**O que mudou.** O app passou a ler 11 anos, e o teto do pilar foi para 85. No caminho apareceu outro erro: o crescimento e o dividendo médio "de 5 anos" usavam todos os anos lidos. Agora olham 5.
+**O que mudou.** O app passou a ler 11 anos, e o teto do pilar foi para 85. No caminho apareceu outro erro: o crescimento "de 5 anos" usava todos os anos lidos, e o dividendo médio, seis. Agora os dois olham 5.
 
 **O que o teste mostrou.** Em 9 empresas, o pilar subiu só 5 pontos, porque nenhuma tinha passado os últimos 10 anos sem reduzir o valor pago. A correção dos indicadores de 5 anos pesou mais: num cálculo aproximado, a nota final variou de 2,9 pontos para baixo a 6,6 para cima.
 
-**O preço.** Num computador local, a busca de 9 ativos foi de 12–13 para 16–20 segundos, e a de um ativo sozinho, de 32 para 40–43.
+**O preço.** Numa medição local, a leitura ficou entre 25% e 40% mais demorada.
+
+## 8. A leitura que demorava (01/12)
+
+**Problema.** Buscar um ativo na CVM chegava a levar perto de 40 segundos.
+
+**A primeira explicação estava errada.** Duas medições feitas em momentos diferentes sugeriam que um ativo sozinho demorava bem mais que nove juntos. Alternando as duas na mesma sessão, o tempo era igual. O custo estava em interpretar milhões de linhas de empresas que ninguém tinha pedido.
+
+**O que mudou.** O app escolhe as linhas pelo CNPJ antes de interpretar o arquivo. Na mesma máquina, um ativo caiu de cerca de 38 para 8 segundos, e um lote de nove, de 40 para menos de 10.
+
+**A conferência.** As leituras nova e antiga foram comparadas em 116 arquivos, com 6,1 milhões de linhas, sem nenhuma diferença. O resultado final também foi igual para 1.035 companhias.
+
+## 9. O app no iPhone (03/12)
+
+**Problema.** Eu queria usar o app no celular, e ele só rodava no meu computador.
+
+**O que escolhi.** Um app instalável pela tela de início, sem passar pela App Store: custo zero e pouco esforço. Para chegar ao computador de fora, o Tailscale, uma rede privada entre os meus aparelhos.
+
+**O que quebrou.** Numa tela de 375 px, o Dashboard ocupava 474 px e vazava para o lado. A janela de categorias cortava botões.
+
+**O que ficou.** Ícone próprio no iPhone, telas ajustadas e o app configurado para iniciar quando entro no Windows. Antes de liberar o acesso, desliguei o modo debug e liguei o login.
+
+**O preço.** O computador precisa estar ligado, sem suspender, e não há modo offline. Comparei opções de hospedagem para não depender dele, mas ainda não adotei nenhuma.
 
 ## Now, next, later
 
@@ -70,9 +92,8 @@ Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Acelerar a busca de um ativo | Leva cerca de 40 segundos | Pequeno: reaproveitar a leitura em lote |
-| **Next** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
-| **Later** | Ler os balanços trimestrais | Hoje só entram os anuais | Maior: somar os últimos 12 meses |
+| **Now** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
+| **Next** | Ler os balanços trimestrais | Hoje só entram os anuais | Maior: somar os últimos 12 meses |
 | **Later** | Sincronizar com os bancos | Hoje os arquivos são enviados à mão | Tem custo: depende de um agregador de Open Finance |
 
 Uma limitação continua: o app conta no máximo 11 anos pagando dividendos, e a nota máxima desse item pede 20.

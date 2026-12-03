@@ -34,8 +34,8 @@ Cada decisão com o motivo e o preço.
 
 ## 7. Ler cada arquivo da CVM uma vez para a carteira toda
 
-**Motivo:** o custo cresce com o número de arquivos, e consultar um ativo por vez repete a leitura. Numa medição local com 11 anos de balanços (novembro de 2026), 9 ativos juntos levaram de 16 a 20 segundos, e um ativo sozinho, de 40 a 43.
-**Preço:** a leitura ainda acontece dentro da requisição, e a busca de um ativo ainda não usa o caminho em lote.
+**Motivo:** o custo cresce com o número de arquivos, e consultar um ativo por vez repete a leitura. As linhas são escolhidas pelo CNPJ antes de o arquivo ser interpretado. Numa medição local com 11 anos de balanços (dezembro de 2026), um ativo sozinho caiu de cerca de 38 para 8 segundos, e um lote de 9, de 40 para menos de 10.
+**Preço:** a leitura ainda acontece dentro da requisição, e o atalho depende de o CNPJ ser a primeira coluna. Se isso mudar, o app volta a ler tudo.
 
 ## 8. Provedor de IA escolhido por variável de ambiente
 
@@ -66,6 +66,11 @@ Cada decisão com o motivo e o preço.
 
 **Motivo:** manter o isolamento entre usuários e deixar a exclusão de conta sem ambiguidade sobre o dono de cada linha. Aceitar a conexão é o consentimento.
 **Preço:** edições e remoções precisam ser propagadas para a cópia.
+
+## 14. App instalável e rede privada para usar no celular
+
+**Motivo:** usar no iPhone sem mensalidade e com os dados continuando no meu computador. Um app de loja pediria taxa anual à Apple.
+**Preço:** o computador precisa ficar ligado, e não há modo offline.
 
 ## Segurança
 
