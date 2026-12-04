@@ -92,7 +92,8 @@ Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
+| **Now** | Ajustar a identidade visual do app e simplificar os gráficos de acompanhamento | Deixar o app com cara própria e os gráficos mais fáceis de ler | Médio: mexe em várias telas |
+| **Next** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
 | **Next** | Ler os balanços trimestrais | Hoje só entram os anuais | Maior: somar os últimos 12 meses |
 | **Later** | Sincronizar com os bancos | Hoje os arquivos são enviados à mão | Tem custo: depende de um agregador de Open Finance |
 
