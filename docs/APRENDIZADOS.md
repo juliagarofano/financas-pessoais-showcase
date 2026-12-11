@@ -62,7 +62,7 @@ São 88 regras numeradas, cada uma marcada como confirmada no código ou apenas 
 
 ## 12. Construir com IA: testar antes de avançar
 
-Dos 77 commits, 71 têm o Claude como coautor. Eu não fazia revisão de código. Mas toda funcionalidade era testada antes de eu partir para melhorias ou para uma nova.
+Dos 88 commits, 82 têm o Claude como coautor. Eu não fazia revisão de código. Mas toda funcionalidade era testada antes de eu partir para melhorias ou para uma nova.
 
 ## 13. Meça o contraste com um script
 

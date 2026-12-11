@@ -4,6 +4,8 @@ Garo, antes chamado de Finanças Pessoais, é um app web que junta extratos e fa
 
 Este repositório conta como ele foi construído. O código fica em um repositório privado.
 
+Não escrevi o código. Conduzi a construção com o Claude Code: defini o que o app faz, as regras de negócio, o nome e a identidade visual, e decidi o que testar e o que ficava de fora.
+
 ![Painel com receitas, despesas, saldo e gastos por categoria](docs/imagens/painel.png)
 
 *Todas as imagens usam um banco de demonstração. Nomes, ativos e valores são inventados.*
@@ -37,9 +39,9 @@ Não recomenda compra nem venda. Não pede senha de banco. Não tem cadastro abe
 |---|---|
 | ![Proventos recebidos por mês](docs/imagens/proventos.png) | ![Ranking com score, confiança e alertas](docs/imagens/score.png) |
 
-## Como é feito
+## Como é feito e quem fez o quê
 
-Flask e SQLAlchemy no backend, SQLite no computador e Postgres em produção. O frontend é HTML, CSS e JavaScript sem framework, com Chart.js nos gráficos. Os PDFs são lidos com pdfplumber e as planilhas com pandas.
+O Claude Code escreveu o código; eu decidi o que construir e conferi o resultado com testes e com o app aberto. A pilha é Flask e SQLAlchemy no backend, SQLite no computador e Postgres em produção. O frontend é HTML, CSS e JavaScript sem framework, com Chart.js nos gráficos. Os PDFs são lidos com pdfplumber e as planilhas com pandas.
 
 Em números, na versão de dezembro de 2026:
 
@@ -48,7 +50,7 @@ Em números, na versão de dezembro de 2026:
 | Regras de negócio documentadas | 88 |
 | Verificações na suíte de testes | 1.370, todas passando |
 | Módulos Python | 28 |
-| Commits entre 14/07 e 25/09/2026 | 77 |
+| Commits entre 14/07 e 11/12/2026 | 88, dos quais 82 com o Claude como coautor |
 
 O histórico começa com o app já funcionando, então os números de commits não contam o início.
 
