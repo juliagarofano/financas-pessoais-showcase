@@ -114,13 +114,28 @@ Em 14/08 o app também passou a reconhecer banco e tipo de arquivo pelo conteúd
 
 **Teste.** 25 verificações novas, incluindo a sessão antiga sendo derrubada e o link com endereço forjado sendo recusado.
 
+## 12. Um nome para o app (11/12)
+
+**Problema.** O app se chamava "Finanças Pessoais", que descreve a categoria e não o produto. Com a identidade nova, eu queria um nome curto que ficasse bom em serifa ao lado do ícone.
+
+**Como decidi.** Fiz uma lista de palavras que lembram base e rumo, como Lastro, Prumo, Pilar e Esteio, e conferi cada uma.
+
+**O que errei.** A primeira checagem foi uma busca na web, que disse que não havia app de finanças chamado Prumo. Fui à App Store e achei dois. A busca na web não lê o conteúdo das lojas de aplicativos. Passei a conferir lá, no lugar onde as pessoas realmente procuram.
+
+**O que escolhi.** Garo, do meu sobrenome. É curto, fica bom em serifa e, na App Store, só apareceram apps de gatos. O preço é que o meu nome vai junto com um produto que guarda finanças de outras pessoas. Ainda não consultei a Google Play nem o registro de marcas do INPI.
+
+**O que mudou no app.** O topo e as telas de entrada ganharam uma marca com o ícone das barras e o nome em serifa, no lugar do emoji. O nome também mudou sob o ícone do iPhone, nos títulos das páginas e nos e-mails de convite e de senha. O nome da pasta e do repositório continua o antigo, para não quebrar caminhos configurados. As imagens deste repositório foram refeitas com o app novo.
+
+**O teste do teste.** Desfiz o nome de propósito em oito pontos, para ver se os testes reclamavam. Sete quebras derrubaram algum teste. A oitava passou sem falha: o e-mail de convite sem remetente nunca era conferido. Corrigi o teste e quebrei o convite de novo, nas quatro frases, e agora cada uma falha.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Simplificar os gráficos de acompanhamento e escolher um nome para o app | Os gráficos de acompanhamento ainda não passaram pela mesma revisão que o resto do app, e o nome atual é provisório | Médio: mexe em várias telas |
+| **Now** | Simplificar os gráficos de acompanhamento | Os gráficos de acompanhamento ainda não passaram pela mesma revisão que o resto do app | Médio: mexe em várias telas |
+| **Now** | Consultar o nome Garo na Google Play e no INPI | Só conferi na App Store | Pequeno: é uma consulta, sem código |
 | **Next** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
 | **Next** | Ler os balanços trimestrais | Hoje só entram os anuais | Maior: somar os últimos 12 meses |
 | **Later** | Sincronizar com os bancos | Hoje os arquivos são enviados à mão | Tem custo: depende de um agregador de Open Finance |

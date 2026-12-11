@@ -82,6 +82,11 @@ Cada decisão com o motivo e o preço.
 **Motivo:** quem esquece a senha precisa de um caminho que não dependa de mim. Um botão do dono para gerar o link de outra pessoa daria acesso aos dados dela.
 **Preço:** depende de e-mail configurado e de um endereço fixo no ambiente. Sem isso, o administrador troca a senha por um script no servidor.
 
+## 17. O nome vem do meu sobrenome
+
+**Motivo:** é curto, fica bom em serifa e não tinha app de finanças com esse nome na App Store. Este repositório é uma vitrine do meu trabalho, então um nome ligado a mim combina com ele.
+**Preço:** o meu nome vai junto com um produto que guarda finanças de outras pessoas. Se um dia o app crescer sem mim, um nome neutro facilitaria separar produto e pessoa. O registro de marca ainda não foi consultado.
+
 ## Segurança
 
 - Login e cadastro por convite, com limite de tentativas.

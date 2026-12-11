@@ -71,3 +71,11 @@ No modo escuro, vi a olho o saldo quase invisível e um botão claro demais. Dep
 ## 14. Recuperar senha é um ponto de entrada
 
 Um link de redefinição funciona como uma senha temporária enviada por e-mail. Por isso o desenho teve cuidados que o resto do login não pedia: resposta igual para conta que existe e que não existe, token guardado só como hash, link montado com um endereço fixo e não com o da requisição, e sessões antigas derrubadas na troca. Cada um virou um teste.
+
+## 15. Um teste que sempre passa pode não conferir nada
+
+Para saber se os testes do nome novo valiam alguma coisa, desfiz o nome em oito pontos do código, um de cada vez, e rodei tudo. Sete quebras foram pegas. Uma não: o teste chamava o e-mail de convite só com o nome de quem convida, então o texto usado sem esse nome nunca era lido. Quebrar o código de propósito e ver se algum teste reclama custou poucos minutos e achou um buraco que 1.339 testes passando não mostravam.
+
+## 16. Confira o nome onde as pessoas procuram
+
+A busca na web disse que o nome que eu preferia estava livre. Na App Store, havia dois apps com ele. A ferramenta não enxergava a loja, e eu aceitei a resposta sem checar a fonte. Agora, para nome, a consulta é na App Store, na Google Play e no INPI, feitas por mim.

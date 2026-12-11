@@ -1,6 +1,6 @@
-# Finanças Pessoais
+# Garo
 
-App web que junta extratos e faturas de banco e corretora, divide despesas entre pessoas e acompanha a saúde de uma carteira voltada a renda passiva. Começou para uma pessoa só e ganhou cadastro por convite.
+Garo, antes chamado de Finanças Pessoais, é um app web que junta extratos e faturas de banco e corretora, divide despesas entre pessoas e acompanha a saúde de uma carteira voltada a renda passiva. Começou para uma pessoa só e ganhou cadastro por convite.
 
 Este repositório conta como ele foi construído. O código fica em um repositório privado.
 
@@ -46,7 +46,7 @@ Em números, na versão de dezembro de 2026:
 | | |
 |---|---|
 | Regras de negócio documentadas | 88 |
-| Verificações na suíte de testes | 1.327, todas passando |
+| Verificações na suíte de testes | 1.339, todas passando |
 | Módulos Python | 28 |
 | Commits entre 14/07 e 25/09/2026 | 77 |
 
