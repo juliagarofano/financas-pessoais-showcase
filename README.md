@@ -1,5 +1,7 @@
 # Garo
 
+[Read in English](README.en.md)
+
 Garo, antes chamado de Finanças Pessoais, é um app web que junta extratos e faturas de banco e corretora, divide despesas entre pessoas e acompanha a saúde de uma carteira voltada a renda passiva. Começou para uma pessoa só e ganhou cadastro por convite.
 
 Este repositório conta como ele foi construído. O código fica em um repositório privado.
