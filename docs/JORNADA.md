@@ -151,7 +151,9 @@ Em 14/08 o app também passou a reconhecer banco e tipo de arquivo pelo conteúd
 
 Foram 12 verificações novas e, de novo, quebrei cada correção de propósito. Uma das nove quebras passou: eu tinha testado só que a tabela da prévia tinha uma largura mínima, não qual era o valor. Troquei o valor por zero e nenhum teste reclamou. Reforcei o teste para olhar o número e a quebra passou a falhar. Depois conferi tudo no navegador, em 1280, 900, 870 e 800 px, e a conferência ainda me fez mudar o desenho da ajuda da divisão: no primeiro formato o texto comprido desalinhava os campos, então ele foi para uma linha própria.
 
-**O que continua sem cobertura.** Um iPhone de verdade, o envio real de e-mail, PDF e foto de fatura, a importação do Splitwise e a leitura da CVM com dados reais. Também sobrou um desencontro que notei só lendo o código: o proprietário vê o botão "Excluir minha conta", mas o app recusa a exclusão da conta dele.
+**O botão do proprietário.** Sobrou um desencontro que notei só lendo o código: o proprietário via o botão "Excluir minha conta", digitava a senha e só então o app recusava. A regra é intencional, porque sem o dono o app fica sem ninguém para gerenciar convites. O defeito era a tela. Agora o dono vê um aviso com o motivo no lugar do botão, e as contas convidadas continuam com ele. Foram 3 verificações novas, e as três quebras de propósito (o dono volta a ver o botão, o convidado perde o botão, o aviso perde o motivo) derrubaram algum teste. O custo dessa regra continua: o dono não tem como apagar os próprios dados pela tela.
+
+**O que continua sem cobertura.** Um iPhone de verdade, o envio real de e-mail, PDF e foto de fatura, a importação do Splitwise e a leitura da CVM com dados reais.
 
 ## Now, next, later
 
@@ -161,9 +163,9 @@ Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento
 |---|---|---|---|
 | **Now** | Simplificar os gráficos de acompanhamento | Os gráficos de acompanhamento ainda não passaram pela mesma revisão que o resto do app | Médio: mexe em várias telas |
 | **Now** | Consultar o nome Garo na Google Play e no INPI | Só conferi na App Store | Pequeno: é uma consulta, sem código |
-| **Now** | Resolver o botão "Excluir minha conta" do proprietário | Ele aparece, mas o app recusa a exclusão depois de pedir a senha | Pequeno: esconder o botão ou explicar o motivo na tela |
 | **Next** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
 | **Next** | Ler os balanços trimestrais | Hoje só entram os anuais | Maior: somar os últimos 12 meses |
+| **Later** | Deixar o proprietário apagar os próprios dados | Hoje a conta dele não pode ser excluída pela tela | Maior: pede um fluxo para passar a propriedade a outra conta antes de excluir |
 | **Later** | Sincronizar com os bancos | Hoje os arquivos são enviados à mão | Tem custo: depende de um agregador de Open Finance |
 
 Uma limitação continua: o app conta no máximo 11 anos pagando dividendos, e a nota máxima desse item pede 20.
