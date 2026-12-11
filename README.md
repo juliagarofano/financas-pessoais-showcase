@@ -46,7 +46,7 @@ Em números, na versão de dezembro de 2026:
 | | |
 |---|---|
 | Regras de negócio documentadas | 88 |
-| Verificações na suíte de testes | 1.358, todas passando |
+| Verificações na suíte de testes | 1.370, todas passando |
 | Módulos Python | 28 |
 | Commits entre 14/07 e 25/09/2026 | 77 |
 

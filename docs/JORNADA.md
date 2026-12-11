@@ -143,7 +143,15 @@ Em 14/08 o app também passou a reconhecer banco e tipo de arquivo pelo conteúd
 
 **O que mudou.** A pessoa titular passou a ter o nome digitado no primeiro acesso. A tela Conta ganhou a troca de senha, que pede a senha atual, tem limite de tentativas e derruba as sessões dos outros aparelhos. A tela "Esqueci" agora avisa logo que não há e-mail e diz como o proprietário redefine pelo script. Escrevi 19 verificações novas e, de novo, quebrei cada correção de propósito: nas nove quebras, algum teste falhou. Cometi um erro no caminho: usei no CSS uma variável de cor que não existia, e o teste de identidade visual avisou.
 
-**O que ficou.** Quatro itens menores: o texto de ajuda da divisão diz "Divide 50/50", mas, com os campos vazios, a outra pessoa fica com 100%; o formulário de cadastro volta apagado depois de um erro; a prévia da importação corta alguns campos em 800 px; e a página de convite inválido tem o título "Criar conta". Esse teste não cobriu um iPhone de verdade, o envio real de e-mail, PDF e foto de fatura, a importação do Splitwise nem a leitura da CVM com dados reais.
+**Os quatro itens menores.** Corrigi depois, num segundo passo:
+- O texto de ajuda do "Valor a dividir" agora diz o que acontece nos dois casos. Com o campo preenchido, só essa fatia vai 50/50 e o resto fica comigo. Vazio, vale o que estiver em "Minha parte".
+- O cadastro e o primeiro acesso devolvem nome e e-mail depois de um erro. A senha não volta, e a caixa da política de privacidade também fica desmarcada de propósito, para o aceite ser explícito a cada envio.
+- As colunas da prévia da importação ficaram mais largas. Quando falta espaço, a tabela rola para o lado em vez de cortar os campos.
+- A página de convite inválido passou a se chamar "Convite inválido".
+
+Foram 12 verificações novas e, de novo, quebrei cada correção de propósito. Uma das nove quebras passou: eu tinha testado só que a tabela da prévia tinha uma largura mínima, não qual era o valor. Troquei o valor por zero e nenhum teste reclamou. Reforcei o teste para olhar o número e a quebra passou a falhar. Depois conferi tudo no navegador, em 1280, 900, 870 e 800 px, e a conferência ainda me fez mudar o desenho da ajuda da divisão: no primeiro formato o texto comprido desalinhava os campos, então ele foi para uma linha própria.
+
+**O que continua sem cobertura.** Um iPhone de verdade, o envio real de e-mail, PDF e foto de fatura, a importação do Splitwise e a leitura da CVM com dados reais. Também sobrou um desencontro que notei só lendo o código: o proprietário vê o botão "Excluir minha conta", mas o app recusa a exclusão da conta dele.
 
 ## Now, next, later
 
@@ -153,7 +161,7 @@ Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento
 |---|---|---|---|
 | **Now** | Simplificar os gráficos de acompanhamento | Os gráficos de acompanhamento ainda não passaram pela mesma revisão que o resto do app | Médio: mexe em várias telas |
 | **Now** | Consultar o nome Garo na Google Play e no INPI | Só conferi na App Store | Pequeno: é uma consulta, sem código |
-| **Now** | Corrigir os quatro itens menores do teste de ponta a ponta | São desencontros de texto e de formulário que o uso do dia a dia vai mostrar | Pequeno: cada um é um ajuste de tela |
+| **Now** | Resolver o botão "Excluir minha conta" do proprietário | Ele aparece, mas o app recusa a exclusão depois de pedir a senha | Pequeno: esconder o botão ou explicar o motivo na tela |
 | **Next** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
 | **Next** | Ler os balanços trimestrais | Hoje só entram os anuais | Maior: somar os últimos 12 meses |
 | **Later** | Sincronizar com os bancos | Hoje os arquivos são enviados à mão | Tem custo: depende de um agregador de Open Finance |
