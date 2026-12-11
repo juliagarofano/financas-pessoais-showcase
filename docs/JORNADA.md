@@ -128,6 +128,23 @@ Em 14/08 o app também passou a reconhecer banco e tipo de arquivo pelo conteúd
 
 **O teste do teste.** Desfiz o nome de propósito em oito pontos, para ver se os testes reclamavam. Sete quebras derrubaram algum teste. A oitava passou sem falha: o e-mail de convite sem remetente nunca era conferido. Corrigi o teste e quebrei o convite de novo, nas quatro frases, e agora cada uma falha.
 
+## 13. Usar o app do zero (11/12)
+
+**Problema.** Os 1.339 testes passavam, mas todos rodam sobre um banco já preparado. Eu queria saber como o app se comporta para quem chega pela primeira vez.
+
+**Como testei.** Subi uma cópia com banco vazio, login e proteção CSRF ligados, como em produção, e fiz o caminho de quem usa: criar a conta pelo primeiro acesso, errar a senha, lançar uma receita e uma despesa, dividir um gasto, importar um extrato fictício duas vezes, abrir as seis abas de investimentos, convidar uma segunda conta, tentar ler e alterar os dados da primeira a partir dela, excluir a segunda e abrir tudo em 375 px.
+
+**O que passou.** Toda tentativa da segunda conta de ler ou mexer nos dados da primeira voltou 404 ou 403. Excluir a conta não deixou nenhuma linha nas 25 tabelas que têm dono. O segundo envio do mesmo extrato marcou as três linhas como duplicadas, e o login passou a responder 429 depois de poucas tentativas erradas.
+
+**O que achei.** Três problemas reais e quatro menores. Os reais:
+- Numa instalação nova, a pessoa que representa o dono nas divisões se chamava "Usuário Padrão", e o nome aparecia nos saldos de grupo. Os testes não viam, porque o início do arquivo de testes renomeia essa pessoa na mão.
+- Não dava para trocar a senha estando logada.
+- "Esqueci minha senha" sem e-mail configurado mandava pedir ao proprietário, e o proprietário não tinha como fazer isso pela tela.
+
+**O que mudou.** A pessoa titular passou a ter o nome digitado no primeiro acesso. A tela Conta ganhou a troca de senha, que pede a senha atual, tem limite de tentativas e derruba as sessões dos outros aparelhos. A tela "Esqueci" agora avisa logo que não há e-mail e diz como o proprietário redefine pelo script. Escrevi 19 verificações novas e, de novo, quebrei cada correção de propósito: nas nove quebras, algum teste falhou. Cometi um erro no caminho: usei no CSS uma variável de cor que não existia, e o teste de identidade visual avisou.
+
+**O que ficou.** Quatro itens menores: o texto de ajuda da divisão diz "Divide 50/50", mas, com os campos vazios, a outra pessoa fica com 100%; o formulário de cadastro volta apagado depois de um erro; a prévia da importação corta alguns campos em 800 px; e a página de convite inválido tem o título "Criar conta". Esse teste não cobriu um iPhone de verdade, o envio real de e-mail, PDF e foto de fatura, a importação do Splitwise nem a leitura da CVM com dados reais.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
@@ -136,6 +153,7 @@ Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento
 |---|---|---|---|
 | **Now** | Simplificar os gráficos de acompanhamento | Os gráficos de acompanhamento ainda não passaram pela mesma revisão que o resto do app | Médio: mexe em várias telas |
 | **Now** | Consultar o nome Garo na Google Play e no INPI | Só conferi na App Store | Pequeno: é uma consulta, sem código |
+| **Now** | Corrigir os quatro itens menores do teste de ponta a ponta | São desencontros de texto e de formulário que o uso do dia a dia vai mostrar | Pequeno: cada um é um ajuste de tela |
 | **Next** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
 | **Next** | Ler os balanços trimestrais | Hoje só entram os anuais | Maior: somar os últimos 12 meses |
 | **Later** | Sincronizar com os bancos | Hoje os arquivos são enviados à mão | Tem custo: depende de um agregador de Open Finance |

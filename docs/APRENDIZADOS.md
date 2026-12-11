@@ -79,3 +79,7 @@ Para saber se os testes do nome novo valiam alguma coisa, desfiz o nome em oito 
 ## 16. Confira o nome onde as pessoas procuram
 
 A busca na web disse que o nome que eu preferia estava livre. Na App Store, havia dois apps com ele. A ferramenta não enxergava a loja, e eu aceitei a resposta sem checar a fonte. Agora, para nome, a consulta é na App Store, na Google Play e no INPI, feitas por mim.
+
+## 17. Prepare o teste do jeito que o primeiro usuário chega
+
+Meus testes começam renomeando a pessoa titular para um nome fixo, para as contas ficarem legíveis. Esse atalho escondia um defeito: numa instalação nova, a titular se chamava "Usuário Padrão" e aparecia assim nos saldos de grupo. Só apareceu quando abri o app com banco vazio e percorri o caminho de quem acabou de instalar. O teste que cobre o caso agora roda um app novo, em outro processo e outro banco, sem nenhum preparo.

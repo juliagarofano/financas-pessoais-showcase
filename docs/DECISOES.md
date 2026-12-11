@@ -96,3 +96,4 @@ Cada decisão com o motivo e o preço.
 - Arquivo enviado é apagado depois da importação. Guardar um arquivo que o app não soube ler só acontece com autorização explícita.
 - Consentimento versionado e exclusão de conta.
 - Recuperação de senha por link de uso único (1 hora), com o token guardado só como hash. A troca encerra as outras sessões.
+- Trocar a senha dentro da conta pede a senha atual, tem limite de tentativas e encerra as sessões dos outros aparelhos.
