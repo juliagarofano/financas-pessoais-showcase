@@ -58,8 +58,16 @@ O câmbio mostra onde a cotação está na faixa dos últimos 90 dias. O planeja
 
 ## 11. Regra escrita vira teste
 
-São 87 regras numeradas, cada uma marcada como confirmada no código ou apenas deduzida, e os números aparecem nas mensagens de commit. A suíte roda em um banco descartável.
+São 88 regras numeradas, cada uma marcada como confirmada no código ou apenas deduzida, e os números aparecem nas mensagens de commit. A suíte roda em um banco descartável.
 
 ## 12. Construir com IA: testar antes de avançar
 
 Dos 77 commits, 71 têm o Claude como coautor. Eu não fazia revisão de código. Mas toda funcionalidade era testada antes de eu partir para melhorias ou para uma nova.
+
+## 13. Meça o contraste com um script
+
+No modo escuro, vi a olho o saldo quase invisível e um botão claro demais. Depois escrevi um script que mede o contraste de todo texto visível em cada tela. Ele achou duas etiquetas um pouco abaixo de 4,5:1 que eu não tinha notado e confirmou que o resto passava. Um teste de controle, com um texto ilegível de propósito, mostrou que a medição realmente pegava o erro.
+
+## 14. Recuperar senha é um ponto de entrada
+
+Um link de redefinição funciona como uma senha temporária enviada por e-mail. Por isso o desenho teve cuidados que o resto do login não pedia: resposta igual para conta que existe e que não existe, token guardado só como hash, link montado com um endereço fixo e não com o da requisição, e sessões antigas derrubadas na troca. Cada um virou um teste.

@@ -20,7 +20,8 @@ Para cuidar das minhas finanças, eu usava pelo menos quatro apps. Precisava aco
 - **Mostra o mês** em um painel, com uma análise opcional por IA (Gemini ou Claude).
 - **Acompanha investimentos**: carteira, proventos, câmbio e um score de 0 a 100 para a renda de ações e FIIs, com dados abertos da CVM.
 - **Sugere onde aportar** a partir de regras definidas pela própria pessoa e projeta a renda com juros compostos.
-- **Abre no iPhone** como app, pela tela de início, acessando o computador por uma rede privada (Tailscale).
+- **Abre no iPhone** como app, pela tela de início, com barra de abas embaixo e um botão para lançar um gasto. Acessa o computador por uma rede privada (Tailscale).
+- **Recupera a senha** por um link de uso único enviado ao e-mail.
 
 ## O que ele não faz
 
@@ -44,8 +45,8 @@ Em números, na versão de dezembro de 2026:
 
 | | |
 |---|---|
-| Regras de negócio documentadas | 87 |
-| Verificações na suíte de testes | 1.282, todas passando |
+| Regras de negócio documentadas | 88 |
+| Verificações na suíte de testes | 1.327, todas passando |
 | Módulos Python | 28 |
 | Commits entre 14/07 e 25/09/2026 | 77 |
 

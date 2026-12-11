@@ -72,6 +72,16 @@ Cada decisão com o motivo e o preço.
 **Motivo:** usar no iPhone sem mensalidade e com os dados continuando no meu computador. Um app de loja pediria taxa anual à Apple.
 **Preço:** o computador precisa ficar ligado, e não há modo offline.
 
+## 15. Um tema claro só, com as cores em variáveis
+
+**Motivo:** manter as cores num lugar, trocar a paleta sem caçar valores e ter um único conjunto para checar contraste. Cheguei a testar o modo escuro e preferi ficar só com o claro.
+**Preço:** quem usa o aparelho no escuro vê um app claro à noite.
+
+## 16. Recuperar senha por link no e-mail, sem atalho para o dono
+
+**Motivo:** quem esquece a senha precisa de um caminho que não dependa de mim. Um botão do dono para gerar o link de outra pessoa daria acesso aos dados dela.
+**Preço:** depende de e-mail configurado e de um endereço fixo no ambiente. Sem isso, o administrador troca a senha por um script no servidor.
+
 ## Segurança
 
 - Login e cadastro por convite, com limite de tentativas.
@@ -80,3 +90,4 @@ Cada decisão com o motivo e o preço.
 - Cookies `HttpOnly`, `SameSite=Lax` e, em produção, `Secure`.
 - Arquivo enviado é apagado depois da importação. Guardar um arquivo que o app não soube ler só acontece com autorização explícita.
 - Consentimento versionado e exclusão de conta.
+- Recuperação de senha por link de uso único (1 hora), com o token guardado só como hash. A troca encerra as outras sessões.

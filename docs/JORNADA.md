@@ -86,13 +86,41 @@ Em 14/08 o app também passou a reconhecer banco e tipo de arquivo pelo conteúd
 
 **O preço.** O computador precisa estar ligado, sem suspender, e não há modo offline. Comparei opções de hospedagem para não depender dele, mas ainda não adotei nenhuma.
 
+## 10. Cara própria para o app (10 a 11/12)
+
+**Problema.** O app tinha a paleta de um projeto de teste: azul vivo, verde-água e um botão de IA com degradê roxo. Eu não suporto roxo, e queria usar o app no iPhone como app, não como site.
+
+**Como decidi.** Antes de mexer no código, respondi perguntas sobre como quero me sentir ao abrir o app: segura, inteligente, confiante, e com vontade de voltar. Não queria me sentir burra, perdida nem triste. Mandei prints de apps que uso (academia, leitura, saúde). O que me atraiu neles foi a organização em cards, mais que a cor. Comparei propostas de paleta em telas de mentira, antes de tocar no app. O azul que tentei para o modo escuro ficou com cara de "azul bebê", então escureci. No fim decidi tirar o modo escuro: o app fica sempre claro, mesmo com o aparelho no escuro.
+
+**O que ficou.** Azul-marinho para ação, verde para receita, terracota para despesa e dourado só para saldo e metas. Títulos com serifa. As 80 cores soltas do CSS viraram variáveis num bloco só, e os gráficos leem as mesmas variáveis. Medi o contraste: o texto passa de 4,5:1 e as cores de gráfico, de 3:1. Um teste novo falha se o roxo voltar.
+
+**O que errei.** Pintei o gráfico de proventos de dourado. Ficou estranho: barras grandes numa cor que eu queria guardar para detalhes pequenos. Voltou ao verde das receitas.
+
+**No iPhone.** Barra de abas embaixo (Início, Painel, Investir e Mais), botão "+ Lançar" que leva direto ao formulário e resumo do mês em cards menores. Conferi no tamanho de 375 px, sem rolagem para o lado.
+
+## 11. Esqueci a senha (11/12)
+
+**Problema.** Fui entrar no app e não lembrava a senha. O app não tinha como recuperar, e a senha só existe no banco como hash, então ninguém consegue lê-la.
+
+**Primeiro conserto.** Um script que roda no terminal do servidor e troca a senha. Ela é digitada na hora, sem passar por argumento nem por variável de ambiente.
+
+**Para quem usa o app.** Um link por e-mail, de uso único, que vale uma hora. Quatro decisões:
+- O banco guarda só o hash do token. Quem lesse o banco não conseguiria usar um link pendente.
+- A resposta é a mesma exista ou não conta com aquele e-mail.
+- O link usa o endereço fixado na configuração, não o que vem na requisição, porque esse pode ser forjado para levar a pessoa a outro site.
+- Trocar a senha encerra as sessões abertas em outros aparelhos. Efeito colateral: todo mundo entra de novo uma vez.
+
+**O que não fiz.** Um botão para o dono gerar o link da senha de outra pessoa. Ele daria acesso à conta e aos dados dela, e quebraria o isolamento entre usuários. Sem e-mail configurado, o administrador roda o script.
+
+**Teste.** 25 verificações novas, incluindo a sessão antiga sendo derrubada e o link com endereço forjado sendo recusado.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Ajustar a identidade visual do app e simplificar os gráficos de acompanhamento | Deixar o app com cara própria e os gráficos mais fáceis de ler | Médio: mexe em várias telas |
+| **Now** | Simplificar os gráficos de acompanhamento e escolher um nome para o app | Os gráficos de acompanhamento ainda não passaram pela mesma revisão que o resto do app, e o nome atual é provisório | Médio: mexe em várias telas |
 | **Next** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
 | **Next** | Ler os balanços trimestrais | Hoje só entram os anuais | Maior: somar os últimos 12 meses |
 | **Later** | Sincronizar com os bancos | Hoje os arquivos são enviados à mão | Tem custo: depende de um agregador de Open Finance |
