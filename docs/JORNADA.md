@@ -204,13 +204,21 @@ Foram 12 verificações novas e, de novo, quebrei cada correção de propósito.
 
 **O que mudou.** A lista mostra tudo o que conta no saldo. Quem aceita o convite escolhe qual contato da própria lista é quem convidou. O grupo de dois aparece, e o que se lança nele passa para a outra conta. Os formulários altos rolam. Conferi com duas contas inventadas, em uma tela do tamanho de um iPhone.
 
+## 20. Os botões que eu não tinha visto (31/12)
+
+**Problema.** Os prints do iPhone mostravam botões sem estilo, na tela "Mais" e na Divisão.
+
+**O que escolhi.** Em vez de corrigir só esses, pedi a revisão de todos. Os botões das telas foram medidos no navegador: seis não tinham estilo nenhum, o "Escolher arquivo" aparecia no padrão do navegador e a maioria usava uma fonte diferente do resto do app.
+
+**O que mais entrou.** O link do convite passou a aparecer na hora em que o grupo de duas pessoas é criado, com o botão de compartilhar do iPhone. A tela dizia "convite enviado" sem que nada tivesse sido enviado.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Resto das correções do uso no iPhone: classificação na importação, escolha da pessoa ao dividir e ajustes de tela | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | Médio a grande |
+| **Now** | Resto das correções do uso no iPhone: classificação na importação e escolha da pessoa ao dividir | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | Médio a grande |
 | **Now** | Observability e métricas de produto | Saber se o app está no ar e se quem usa consegue importar | Maior |
 | **Next** | Notificação no celular quando lançarem uma despesa com você | Hoje a pessoa só descobre se abrir o app | Médio |
 | **Next** | Limite mensal e por categoria | Dá ao ritmo de gasto uma linha de chegada | Médio |
