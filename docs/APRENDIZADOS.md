@@ -62,7 +62,7 @@ São 89 regras numeradas, cada uma marcada como confirmada no código ou apenas 
 
 ## 12. Construir com IA: testar antes de avançar
 
-Dos 120 commits, 114 têm o Claude como coautor. Eu não fazia revisão de código. Mas toda funcionalidade era testada antes de eu partir para melhorias ou para uma nova.
+Dos 122 commits, 116 têm o Claude como coautor. Eu não fazia revisão de código. Mas toda funcionalidade era testada antes de eu partir para melhorias ou para uma nova.
 
 ## 13. Meça o contraste com um script
 
@@ -96,3 +96,6 @@ Esperar que a pessoa lembre de relatar um problema perde a maior parte deles. An
 
 A troca de senha deixava a sessão com uma referência circular. Funcionava porque nada lia aquele valor depois. A primeira funcionalidade que leu fez o teste estourar.
 
+## 21. Conferir o que a outra pessoa vê
+
+A despesa chegava na segunda conta e o saldo batia, mas a lista de lá aparecia vazia. Num app de duas pontas, o teste precisa entrar como a segunda pessoa e olhar a tela dela.

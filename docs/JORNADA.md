@@ -196,14 +196,23 @@ Foram 12 verificações novas e, de novo, quebrei cada correção de propósito.
 
 **O que o código novo revelou.** A troca de senha guardava na sessão uma referência que apontava para si mesma. Não aparecia porque nada lia o usuário logo depois. Quando o registro passou a ler, um teste estourou.
 
+## 19. Duas pessoas usando de verdade (31/12)
+
+**Problema.** No primeiro uso a dois, pelo iPhone, quatro coisas travaram. O grupo de duas pessoas era criado e não aparecia. Quem recebia uma despesa via o saldo e uma lista vazia. Quem aceitava o convite ficava com o mesmo contato duas vezes. E o formulário de nova dívida não rolava até o botão de salvar.
+
+**Por que passou.** Os testes conferiam que a cópia da despesa era criada na outra conta, e ela era. Nenhum conferia o que a tela listava do outro lado.
+
+**O que mudou.** A lista mostra tudo o que conta no saldo. Quem aceita o convite escolhe qual contato da própria lista é quem convidou. O grupo de dois aparece, e o que se lança nele passa para a outra conta. Os formulários altos rolam. Conferi com duas contas inventadas, em uma tela do tamanho de um iPhone.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Corrigir o que aparecer no uso no iPhone | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | A definir |
+| **Now** | Resto das correções do uso no iPhone: classificação na importação, escolha da pessoa ao dividir e ajustes de tela | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | Médio a grande |
 | **Now** | Observability e métricas de produto | Saber se o app está no ar e se quem usa consegue importar | Maior |
+| **Next** | Notificação no celular quando lançarem uma despesa com você | Hoje a pessoa só descobre se abrir o app | Médio |
 | **Next** | Limite mensal e por categoria | Dá ao ritmo de gasto uma linha de chegada | Médio |
 | **Next** | Tela "Sobre a IA" antes da análise | Mostrar o que é enviado antes de enviar | Pequeno |
 | **Next** | Baixar os lançamentos | Hoje o app só importa | Pequeno |
