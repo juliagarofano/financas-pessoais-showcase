@@ -7,10 +7,10 @@ Cada decisão com o motivo e o preço.
 **Motivo:** testes com instâncias isoladas e configuração por ambiente.
 **Preço:** o arquivo de rotas cresceu muito.
 
-## 2. SQLite no computador, Postgres em produção
+## 2. SQLite, com a porta aberta para Postgres
 
-**Motivo:** nenhum serviço para instalar durante o desenvolvimento, e a troca acontece por uma variável de ambiente.
-**Preço:** as mudanças de schema precisam funcionar nos dois bancos.
+**Motivo:** nenhum serviço para instalar durante o desenvolvimento, e para poucas pessoas ele também basta no servidor. A troca para Postgres acontece por uma variável de ambiente.
+**Preço:** as mudanças de schema precisam funcionar nos dois bancos, e a cópia de segurança fica por minha conta.
 
 ## 3. Fundamentos de ações pelos Dados Abertos da CVM
 
@@ -70,7 +70,7 @@ Cada decisão com o motivo e o preço.
 ## 14. App instalável e rede privada para usar no celular
 
 **Motivo:** usar no iPhone sem mensalidade e com os dados continuando no meu computador. Um app de loja pediria taxa anual à Apple.
-**Preço:** o computador precisa ficar ligado, e não há modo offline.
+**Preço:** não há modo offline. No começo o computador precisava ficar ligado, o que a decisão 18 resolveu.
 
 ## 15. Um tema claro só, com as cores em variáveis
 
@@ -87,6 +87,16 @@ Cada decisão com o motivo e o preço.
 **Motivo:** é curto, fica bom em serifa e não tinha app de finanças com esse nome na App Store. Este repositório é uma vitrine do meu trabalho, então um nome ligado a mim combina com ele.
 **Preço:** o meu nome vai junto com um produto que guarda finanças de outras pessoas. Se um dia o app crescer sem mim, um nome neutro facilitaria separar produto e pessoa. O registro de marca ainda não foi consultado.
 
+## 18. Servidor próprio, fechado por rede privada
+
+**Motivo:** outra pessoa usar o app sem depender do meu computador, sem abrir o app para a internet.
+**Preço:** mensalidade, atualização manual por um script, cada convidado precisa instalar o Tailscale, e os dados passam a ficar fora do Brasil.
+
+## 19. Registro de uso sem conteúdo financeiro
+
+**Motivo:** saber onde o app falha sem olhar o dinheiro de ninguém. Todo campo é um código de lista fechada; o único texto livre é o comentário que a pessoa escolhe escrever.
+**Preço:** sei que uma importação falhou e o tipo do erro, mas não qual arquivo era.
+
 ## Segurança
 
 - Login e cadastro por convite, com limite de tentativas.
@@ -97,3 +107,5 @@ Cada decisão com o motivo e o preço.
 - Consentimento versionado e exclusão de conta.
 - Recuperação de senha por link de uso único (1 hora), com o token guardado só como hash. A troca encerra as outras sessões.
 - Trocar a senha dentro da conta pede a senha atual, tem limite de tentativas e encerra as sessões dos outros aparelhos.
+- PDF com senha: a senha é usada na leitura e não é guardada.
+- Registro de uso sem valores nem descrições, apagado em 90 dias ou junto com a conta.

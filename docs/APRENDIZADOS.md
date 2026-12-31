@@ -58,11 +58,11 @@ O câmbio mostra onde a cotação está na faixa dos últimos 90 dias. O planeja
 
 ## 11. Regra escrita vira teste
 
-São 88 regras numeradas, cada uma marcada como confirmada no código ou apenas deduzida, e os números aparecem nas mensagens de commit. A suíte roda em um banco descartável.
+São 89 regras numeradas, cada uma marcada como confirmada no código ou apenas deduzida, e os números aparecem nas mensagens de commit. A suíte roda em um banco descartável.
 
 ## 12. Construir com IA: testar antes de avançar
 
-Dos 89 commits, 83 têm o Claude como coautor. Eu não fazia revisão de código. Mas toda funcionalidade era testada antes de eu partir para melhorias ou para uma nova.
+Dos 120 commits, 114 têm o Claude como coautor. Eu não fazia revisão de código. Mas toda funcionalidade era testada antes de eu partir para melhorias ou para uma nova.
 
 ## 13. Meça o contraste com um script
 
@@ -83,3 +83,16 @@ A busca na web disse que o nome que eu preferia estava livre. Na App Store, havi
 ## 17. Prepare o teste do jeito que o primeiro usuário chega
 
 Meus testes começam renomeando a pessoa titular para um nome fixo, para as contas ficarem legíveis. Esse atalho escondia um defeito: numa instalação nova, a titular se chamava "Usuário Padrão" e aparecia assim nos saldos de grupo. Só apareceu quando abri o app com banco vazio e percorri o caminho de quem acabou de instalar. O teste que cobre o caso agora roda um app novo, em outro processo e outro banco, sem nenhum preparo.
+
+## 18. A política de privacidade acompanha a infraestrutura
+
+O texto foi escrito quando o app rodava no meu computador. Ao mudar para um servidor, duas frases deixaram de ser verdade: a exclusão sem cópia e o silêncio sobre onde os dados ficam. Hoje um teste confere se o prazo das cópias escrito na política é o mesmo do script do servidor.
+
+## 19. Quem testa não conta tudo
+
+Esperar que a pessoa lembre de relatar um problema perde a maior parte deles. Anotar o que aconteceu e perguntar na hora, com um toque, pede quase nada de quem usa.
+
+## 20. Um defeito pode ficar quieto até alguém ler
+
+A troca de senha deixava a sessão com uma referência circular. Funcionava porque nada lia aquele valor depois. A primeira funcionalidade que leu fez o teste estourar.
+

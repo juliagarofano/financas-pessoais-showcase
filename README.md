@@ -22,9 +22,13 @@ Para cuidar das minhas finanças, eu usava pelo menos quatro apps. Precisava aco
 - **Categoriza** com regras por palavra-chave e com o histórico de quem usa.
 - **Divide despesas** por pessoa ou grupo, importa o Splitwise e cruza o mesmo gasto entre duas contas conectadas.
 - **Mostra o mês** em um painel, com uma análise opcional por IA (Gemini ou Claude).
+- **Olha para a frente:** deduz as parcelas futuras do cartão, detecta contas que se repetem para a pessoa confirmar e estima o mês atual e os dois seguintes.
 - **Acompanha investimentos**: carteira, proventos, câmbio e um score de 0 a 100 para a renda de ações e FIIs, com dados abertos da CVM.
 - **Sugere onde aportar** a partir de regras definidas pela própria pessoa e projeta a renda com juros compostos.
-- **Abre no iPhone** como app, pela tela de início, com barra de abas embaixo e um botão para lançar um gasto. Acessa o computador por uma rede privada (Tailscale).
+- **Abre no iPhone** como app, pela tela de início, com barra de abas embaixo e um botão para lançar um gasto. Acessa o servidor por uma rede privada (Tailscale).
+- **Recebe quem chega** com um tour por tela e um resumo depois do primeiro arquivo.
+- **Protege o que está na tela:** um botão oculta os valores, e PDF com senha é aberto sem que a senha seja guardada.
+- **Mostra como está sendo usado:** anota telas abertas e importações que falharam, sem valores nem descrições, e faz no máximo uma pergunta de um toque por semana.
 - **Recupera a senha** por um link de uso único enviado ao e-mail, e permite trocá-la dentro da conta.
 
 ## O que ele não faz
@@ -43,16 +47,16 @@ Não recomenda compra nem venda. Não pede senha de banco. Não tem cadastro abe
 
 ## Como é feito e quem fez o quê
 
-O Claude Code escreveu o código; eu decidi o que construir e conferi o resultado com testes e com o app aberto. A pilha é Flask e SQLAlchemy no backend, SQLite no computador e Postgres em produção. O frontend é HTML, CSS e JavaScript sem framework, com Chart.js nos gráficos. Os PDFs são lidos com pdfplumber e as planilhas com pandas.
+O Claude Code escreveu o código; eu decidi o que construir e conferi o resultado com testes e com o app aberto. A pilha é Flask e SQLAlchemy no backend, SQLite, no meu computador durante o desenvolvimento e no servidor que está no ar; o app também está preparado para Postgres. O frontend é HTML, CSS e JavaScript sem framework, com Chart.js nos gráficos. Os PDFs são lidos com pdfplumber e as planilhas com pandas.
 
 Em números, na versão de dezembro de 2026:
 
 | | |
 |---|---|
-| Regras de negócio documentadas | 88 |
-| Verificações na suíte de testes | 1.373, todas passando |
-| Módulos Python | 28 |
-| Commits entre 14/07 e 11/12/2026 | 89, dos quais 83 com o Claude como coautor |
+| Regras de negócio documentadas | 89 |
+| Verificações na suíte de testes | 1.506, todas passando |
+| Módulos Python | 32 |
+| Commits entre 14/07 e 31/12/2026 | 120, dos quais 114 com o Claude como coautor |
 
 O histórico começa com o app já funcionando, então os números de commits não contam o início.
 
@@ -64,6 +68,6 @@ O histórico começa com o app já funcionando, então os números de commits n�
 
 ## Status
 
-Uso pessoal e por convite. Preparado para hospedagem no Render com Postgres.
+Em beta, por convite. Roda em um servidor na AWS (Lightsail), acessível só por uma rede privada.
 
 Quer conversar sobre o projeto? Me chame no [LinkedIn](https://www.linkedin.com/in/julia-garofano-dos-santos-021b15a5/).

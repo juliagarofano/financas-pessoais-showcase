@@ -22,9 +22,13 @@ To manage my finances I used at least four apps. I needed to track spending, get
 - **Categorizes** with keyword rules and with the user's own history.
 - **Splits expenses** by person or group, imports from Splitwise and matches the same expense across two connected accounts.
 - **Shows the month** on a dashboard, with an optional AI analysis (Gemini or Claude).
+- **Looks ahead:** infers upcoming card instalments, detects recurring bills for the user to confirm and forecasts the current month and the next two.
 - **Tracks investments**: portfolio, dividends and interest, exchange rates, and a 0 to 100 score for income from stocks and REITs, built on open data from CVM, Brazil's securities regulator.
 - **Suggests where to invest next** from rules the user defines, and projects income with compound interest.
-- **Opens on the iPhone** as an app from the Home Screen, with a tab bar at the bottom and a button to log an expense. It reaches the computer through a private network (Tailscale).
+- **Opens on the iPhone** as an app from the Home Screen, with a tab bar at the bottom and a button to log an expense. It reaches the server through a private network (Tailscale).
+- **Welcomes newcomers** with a tour on each screen and a summary after the first file.
+- **Protects what is on screen:** one button hides the amounts, and password-protected PDFs are opened without the password being stored.
+- **Shows how it is being used:** it records screens opened and failed imports, with no amounts or descriptions, and asks at most one one-tap question a week.
 - **Recovers the password** through a single-use link sent by email, and lets users change it inside the account.
 
 ## What it does not do
@@ -43,16 +47,16 @@ It does not recommend buying or selling. It does not ask for bank passwords. It 
 
 ## How it is built, and who did what
 
-Claude Code wrote the code; I decided what to build and checked the result with tests and with the app open. The stack is Flask and SQLAlchemy on the backend, SQLite on the computer and Postgres in production. The frontend is plain HTML, CSS and JavaScript, with Chart.js for the charts. PDFs are read with pdfplumber and spreadsheets with pandas.
+Claude Code wrote the code; I decided what to build and checked the result with tests and with the app open. The stack is Flask and SQLAlchemy on the backend, SQLite, both on my computer during development and on the live server; the app is also ready for Postgres. The frontend is plain HTML, CSS and JavaScript, with Chart.js for the charts. PDFs are read with pdfplumber and spreadsheets with pandas.
 
 In numbers, as of the December 2026 version:
 
 | | |
 |---|---|
-| Documented business rules | 88 |
-| Automated checks in the test suite | 1,373, all passing |
-| Python modules | 28 |
-| Commits between Jul 14 and Dec 11, 2026 | 89, of which 83 co-authored by Claude |
+| Documented business rules | 89 |
+| Automated checks in the test suite | 1,506, all passing |
+| Python modules | 32 |
+| Commits between Jul 14 and Dec 31, 2026 | 120, of which 114 co-authored by Claude |
 
 The history starts with the app already working, so the commit counts do not cover the beginning.
 
@@ -66,6 +70,6 @@ The documents below are in Portuguese.
 
 ## Status
 
-Personal use and by invitation. Ready to be hosted on Render with Postgres.
+In beta, by invitation. It runs on an AWS Lightsail server, reachable only through a private network.
 
 Want to talk about the project? Message me on [LinkedIn](https://www.linkedin.com/in/julia-garofano-dos-santos-021b15a5/).

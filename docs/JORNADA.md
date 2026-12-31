@@ -155,17 +155,62 @@ Foram 12 verificações novas e, de novo, quebrei cada correção de propósito.
 
 **O que continua sem cobertura.** Um iPhone de verdade, o envio real de e-mail, PDF e foto de fatura, a importação do Splitwise e a leitura da CVM com dados reais.
 
+## 14. Olhar para a frente (11 a 14/12)
+
+**Problema.** O app contava bem o que já tinha acontecido e não dizia nada sobre o que vinha.
+
+**Como decidi.** Baixei dois apps de finanças brasileiros e percorri cada um do primeiro acesso até a tela de assinatura. Comparei com o que o meu já fazia, direto no código, e montei um backlog em ordem de valor e custo. Os gráficos novos eu aprovei em desenho antes de existirem no app.
+
+**O que ficou.** Gráficos mais simples, com paleta suave. Um gráfico do que mudou de um mês para o outro e outro do ritmo de gasto. Parcelas futuras deduzidas pelo "03/10" de cada compra, contas que se repetem confirmadas uma a uma e a previsão de três meses em três camadas: certo, provável e estimado. Só o estimado tem margem.
+
+**Uma correção de rumo.** Pensei em esconder um gráfico que sobrava na tela. Preferi deixá-lo opcional, para quem usa escolher.
+
+## 15. Privacidade na tela e começar do zero (16 e 17/12)
+
+- Botão que oculta os valores, para abrir o app perto de outras pessoas.
+- PDF com senha: a tela pede a senha, usa e descarta.
+- Apagar os próprios dados. Eu queria testar a divisão a dois começando do zero. O app faz uma cópia do banco antes.
+- Um resumo do mês logo depois dos primeiros arquivos, com as causas mais comuns para um número que não bate.
+
+## 16. Um tour no lugar de um cartão (22/12)
+
+**Problema.** O primeiro uso era um cartão parado no topo, e só na primeira tela.
+
+**O que escolhi.** Balões que passam de um item a outro, em seis telas, na primeira visita de cada pessoa, com opção de pular.
+
+**O que quebrou.** No tamanho de um celular, o último balão da importação ficava atrás da barra de baixo.
+
+## 17. Sair do meu computador (22 a 30/12)
+
+**Problema.** Para outra pessoa usar o app, o meu computador precisava ficar ligado.
+
+**O que escolhi.** Um servidor pequeno na AWS, fechado para a internet e acessível só pela rede privada, com cópia diária do banco. Fiquei na região de Ohio porque saía mais barata que a de São Paulo. O preço é a distância: da minha rede, cada ida e volta leva cerca de 150 ms, contra cerca de 20 ms até São Paulo.
+
+**O que precisou mudar junto.** A política de privacidade prometia que excluir a conta apagava tudo na hora, e o servidor guarda cópias por 14 dias. Também não dizia que os dados ficam fora do Brasil. Reescrevi antes de convidar mais gente.
+
+## 18. Saber o que acontece sem perguntar (30 e 31/12)
+
+**Problema.** A primeira pessoa convidada começou a usar, e eu não ia ficar sabendo do que ela não comentasse.
+
+**Como decidi.** Um botão de feedback no menu depende de a pessoa lembrar. Escolhi o app anotar o que acontece e, às vezes, perguntar com um toque: "Os valores bateram?" depois de importar, ou "Deu erro. Me avisar?" quando algo falha. No máximo uma pergunta por semana. Valores, descrições e nomes de arquivo ficam fora do registro, que é apagado em 90 dias.
+
+**O que o código novo revelou.** A troca de senha guardava na sessão uma referência que apontava para si mesma. Não aparecia porque nada lia o usuário logo depois. Quando o registro passou a ler, um teste estourou.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Simplificar os gráficos de acompanhamento | Os gráficos de acompanhamento ainda não passaram pela mesma revisão que o resto do app | Médio: mexe em várias telas |
-| **Now** | Consultar o nome Garo na Google Play e no INPI | Só conferi na App Store | Pequeno: é uma consulta, sem código |
-| **Next** | Ler a CVM em segundo plano | A tela fica esperando a leitura terminar | Médio: a triagem de ativos já funciona assim |
-| **Next** | Ler os balanços trimestrais | Hoje só entram os anuais | Maior: somar os últimos 12 meses |
-| **Later** | Deixar o proprietário apagar os próprios dados | Hoje a conta dele não pode ser excluída pela tela | Maior: pede um fluxo para passar a propriedade a outra conta antes de excluir |
-| **Later** | Sincronizar com os bancos | Hoje os arquivos são enviados à mão | Tem custo: depende de um agregador de Open Finance |
+| **Now** | Corrigir o que aparecer no uso no iPhone | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | A definir |
+| **Now** | Observability e métricas de produto | Saber se o app está no ar e se quem usa consegue importar | Maior |
+| **Next** | Limite mensal e por categoria | Dá ao ritmo de gasto uma linha de chegada | Médio |
+| **Next** | Tela "Sobre a IA" antes da análise | Mostrar o que é enviado antes de enviar | Pequeno |
+| **Next** | Baixar os lançamentos | Hoje o app só importa | Pequeno |
+| **Later** | Ler a CVM em segundo plano e os balanços trimestrais | A tela espera a leitura, e só entram os anuais | Maior |
+| **Later** | Retrospectiva do ano, para 2027 | Um fechamento que dá vontade de mostrar | Médio |
+| **Later** | Conquistas, chat com IA e metas | Só entram se eu for usar | Médio a maior |
+
+Sincronizar com os bancos ficou fora por decisão: não pedir conexão com o banco é parte da proposta.
 
 Uma limitação continua: o app conta no máximo 11 anos pagando dividendos, e a nota máxima desse item pede 20.
