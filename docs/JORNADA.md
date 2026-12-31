@@ -229,7 +229,7 @@ Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
 | **Now** | Resto das correções do uso no iPhone: escolher a pessoa numa lista ao dividir e mandar o extrato direto do app do banco | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | Médio |
-| **Now** | Observability e métricas de produto | Saber se o app está no ar e se quem usa consegue importar | Maior |
+| **Now** | Observability e métricas de produto | Saber se o app está no ar, se quem usa consegue importar e quantas categorias sugeridas são aceitas sem troca | Maior |
 | **Next** | Notificação no celular quando lançarem uma despesa com você | Hoje a pessoa só descobre se abrir o app | Médio |
 | **Next** | Limite mensal e por categoria | Dá ao ritmo de gasto uma linha de chegada | Médio |
 | **Next** | Tela "Sobre a IA" antes da análise | Mostrar o que é enviado antes de enviar | Pequeno |

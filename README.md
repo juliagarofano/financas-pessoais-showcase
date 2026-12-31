@@ -56,7 +56,7 @@ Em números, na versão de dezembro de 2026:
 | Regras de negócio documentadas | 92 |
 | Verificações na suíte de testes | 1.537, todas passando |
 | Módulos Python | 33 |
-| Commits entre 14/07 e 31/12/2026 | 124, dos quais 118 com o Claude como coautor |
+| Commits entre 14/07 e 31/12/2026 | 125, dos quais 119 com o Claude como coautor |
 
 O histórico começa com o app já funcionando, então os números de commits não contam o início.
 
