@@ -19,7 +19,7 @@ Para cuidar das minhas finanças, eu usava pelo menos quatro apps. Precisava aco
 ## O que ele faz
 
 - **Importa arquivos reais** (CSV, XLSX e PDF), identifica banco e tipo pelo conteúdo, remove duplicatas e avisa quais meses estão faltando. Prints de extrato e de fatura são lidos por IA.
-- **Categoriza** com regras por palavra-chave e com o histórico de quem usa.
+- **Categoriza** com regras por palavra-chave e com o histórico de quem usa, comparando a descrição inteira. Antes de reclassificar o que já foi lançado, mostra o que mudaria.
 - **Divide despesas** por pessoa ou grupo, importa o Splitwise e cruza o mesmo gasto entre duas contas conectadas.
 - **Mostra o mês** em um painel, com uma análise opcional por IA (Gemini ou Claude).
 - **Olha para a frente:** deduz as parcelas futuras do cartão, detecta contas que se repetem para a pessoa confirmar e estima o mês atual e os dois seguintes.
@@ -53,10 +53,10 @@ Em números, na versão de dezembro de 2026:
 
 | | |
 |---|---|
-| Regras de negócio documentadas | 90 |
-| Verificações na suíte de testes | 1.521, todas passando |
-| Módulos Python | 32 |
-| Commits entre 14/07 e 31/12/2026 | 123, dos quais 117 com o Claude como coautor |
+| Regras de negócio documentadas | 92 |
+| Verificações na suíte de testes | 1.537, todas passando |
+| Módulos Python | 33 |
+| Commits entre 14/07 e 31/12/2026 | 124, dos quais 118 com o Claude como coautor |
 
 O histórico começa com o app já funcionando, então os números de commits não contam o início.
 

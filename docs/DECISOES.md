@@ -97,6 +97,11 @@ Cada decisão com o motivo e o preço.
 **Motivo:** saber onde o app falha sem olhar o dinheiro de ninguém. Todo campo é um código de lista fechada; o único texto livre é o comentário que a pessoa escolhe escrever.
 **Preço:** sei que uma importação falhou e o tipo do erro, mas não qual arquivo era.
 
+## 20. Histórico antigo como exemplo, sem virar lançamento
+
+**Motivo:** recuperar o que o app tinha aprendido sem trazer de volta os dados apagados de propósito. As linhas ensinam a classificação e não aparecem em lista, total nem gráfico.
+**Preço:** mais uma tabela com descrições e valores, que precisa ser apagada junto ao zerar os dados ou excluir a conta.
+
 ## Segurança
 
 - Login e cadastro por convite, com limite de tentativas.

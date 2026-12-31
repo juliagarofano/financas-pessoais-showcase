@@ -212,13 +212,23 @@ Foram 12 verificações novas e, de novo, quebrei cada correção de propósito.
 
 **O que mais entrou.** O link do convite passou a aparecer na hora em que o grupo de duas pessoas é criado, com o botão de compartilhar do iPhone. A tela dizia "convite enviado" sem que nada tivesse sido enviado.
 
+## 21. Ler a descrição inteira (31/12)
+
+**Problema.** Na importação de um extrato de conta corrente, poucas despesas vinham classificadas certo, a descrição aparecia cortada no iPhone e o valor vinha sem separador de milhar. O app comparava só a primeira palavra, então todo "PIX TRANSF" ou "DÉBITO AUTOMÁTICO" contava como o mesmo lugar.
+
+**O que pedi.** Comparar pela descrição inteira, porque o que separa um lançamento do outro vem depois do começo. E usar a cópia feita antes de zerar os dados para o app reaprender.
+
+**O que a medição mostrou.** Classificando cada mês do histórico só com o que veio antes, os acertos foram de 67,7% para 68,5% e os erros de 7,2% para 6,2%. No cartão, nos seis meses mais recentes, os acertos foram de 58,1% para 63,9%. Na conta corrente, o acerto caiu um pouco (71,5% para 70,1%) e o erro também (8,1% para 7,2%). Só com palavras-chave, sem histórico, o acerto fica perto de 40%: o que mais pesa é o app ter o histórico.
+
+**O que mais mudou.** O histórico antigo entra por um arquivo e serve só de exemplo. As sugestões aparecem como "de → para" e nada muda até confirmar. A importação virou um cartão por lançamento, com a descrição inteira e o valor como 9.458,62. A tela foi conferida no navegador, no tamanho de um iPhone e com dados inventados; no aparelho ainda falta.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Resto das correções do uso no iPhone: classificação na importação e escolha da pessoa ao dividir | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | Médio a grande |
+| **Now** | Resto das correções do uso no iPhone: escolher a pessoa numa lista ao dividir e mandar o extrato direto do app do banco | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | Médio |
 | **Now** | Observability e métricas de produto | Saber se o app está no ar e se quem usa consegue importar | Maior |
 | **Next** | Notificação no celular quando lançarem uma despesa com você | Hoje a pessoa só descobre se abrir o app | Médio |
 | **Next** | Limite mensal e por categoria | Dá ao ritmo de gasto uma linha de chegada | Médio |

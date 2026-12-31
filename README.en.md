@@ -19,7 +19,7 @@ To manage my finances I used at least four apps. I needed to track spending, get
 ## What it does
 
 - **Imports real files** (CSV, XLSX and PDF), detects the bank and the type from the content, removes duplicates and flags which months are missing. Screenshots of statements and card bills are read by AI.
-- **Categorizes** with keyword rules and with the user's own history.
+- **Categorizes** with keyword rules and with the user's own history, comparing the whole description. Before reclassifying existing entries, it shows what would change.
 - **Splits expenses** by person or group, imports from Splitwise and matches the same expense across two connected accounts.
 - **Shows the month** on a dashboard, with an optional AI analysis (Gemini or Claude).
 - **Looks ahead:** infers upcoming card instalments, detects recurring bills for the user to confirm and forecasts the current month and the next two.
@@ -53,10 +53,10 @@ In numbers, as of the December 2026 version:
 
 | | |
 |---|---|
-| Documented business rules | 90 |
-| Automated checks in the test suite | 1,521, all passing |
-| Python modules | 32 |
-| Commits between Jul 14 and Dec 31, 2026 | 123, of which 117 co-authored by Claude |
+| Documented business rules | 92 |
+| Automated checks in the test suite | 1,537, all passing |
+| Python modules | 33 |
+| Commits between Jul 14 and Dec 31, 2026 | 124, of which 118 co-authored by Claude |
 
 The history starts with the app already working, so the commit counts do not cover the beginning.
 

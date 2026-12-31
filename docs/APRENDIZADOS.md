@@ -103,3 +103,7 @@ A despesa chegava na segunda conta e o saldo batia, mas a lista de lá aparecia 
 ## 22. Um defeito visto costuma ter vizinhos
 
 Os prints mostravam dois botões sem estilo. A medição de todos achou seis, além do "Escolher arquivo" no padrão do navegador e da fonte trocada.
+
+## 23. Medir a melhora antes de anunciar
+
+Comparar a descrição inteira parecia que ia resolver a classificação. Medido no histórico, o acerto total subiu menos de um ponto. A maior parte do que o app ainda não acerta é lugar que nunca tinha aparecido, e aí comparar texto não ajuda.
