@@ -102,6 +102,11 @@ Cada decisão com o motivo e o preço.
 **Motivo:** recuperar o que o app tinha aprendido sem trazer de volta os dados apagados de propósito. As linhas ensinam a classificação e não aparecem em lista, total nem gráfico.
 **Preço:** mais uma tabela com descrições e valores, que precisa ser apagada junto ao zerar os dados ou excluir a conta.
 
+## 21. Dividir só com quem tem grupo ou convite
+
+**Motivo:** o nome digitado criava um contato novo a cada grafia. Escolhendo numa lista, a despesa cai na pessoa certa.
+**Preço:** para dividir com alguém de fora da lista é preciso criar o grupo antes, e na importação isso significa sair da tela sem confirmar.
+
 ## Segurança
 
 - Login e cadastro por convite, com limite de tentativas.

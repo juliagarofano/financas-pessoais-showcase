@@ -222,15 +222,24 @@ Foram 12 verificações novas e, de novo, quebrei cada correção de propósito.
 
 **O que mais mudou.** O histórico antigo entra por um arquivo e serve só de exemplo. As sugestões aparecem como "de → para" e nada muda até confirmar. A importação virou um cartão por lançamento, com a descrição inteira e o valor como 9.458,62. A tela foi conferida no navegador, no tamanho de um iPhone e com dados inventados; no aparelho ainda falta.
 
+## 22. Escolher a pessoa em vez de digitar (02/01)
+
+**Problema.** Na hora de dividir, o nome da pessoa era um campo aberto. Um nome escrito de outro jeito virava outro contato, e a despesa podia não chegar à conta da outra pessoa.
+
+**O que pedi.** Mostrar só quem já tem grupo ou convite comigo, para escolher, e usar os nomes de rateio do Splitwise, que acho mais fáceis.
+
+**O que mudou.** Os quatro lugares onde se divide (lançamento novo, gasto já lançado, importação e despesa provisória) passaram a usar a mesma peça. Cada opção já diz quanto a outra pessoa te deve, com o nome dela. Porcentagem e valor exato ficam em "Mais opções". As telas foram conferidas no navegador, com dados inventados; no aparelho ainda falta.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Resto das correções do uso no iPhone: escolher a pessoa numa lista ao dividir e mandar o extrato direto do app do banco | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | Médio |
+| **Now** | Resto das correções do uso no iPhone: mandar o extrato direto do app do banco | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | Médio |
 | **Now** | Observability e métricas de produto | Saber se o app está no ar, se quem usa consegue importar e quantas categorias sugeridas são aceitas sem troca | Maior |
 | **Next** | Notificação no celular quando lançarem uma despesa com você | Hoje a pessoa só descobre se abrir o app | Médio |
+| **Next** | A cada extrato importado, conferir se o que estava agendado saiu | Um lançamento futuro que não se confirmou continua no app como gasto | Médio |
 | **Next** | Limite mensal e por categoria | Dá ao ritmo de gasto uma linha de chegada | Médio |
 | **Next** | Tela "Sobre a IA" antes da análise | Mostrar o que é enviado antes de enviar | Pequeno |
 | **Next** | Baixar os lançamentos | Hoje o app só importa | Pequeno |

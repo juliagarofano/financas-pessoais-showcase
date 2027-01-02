@@ -20,7 +20,7 @@ To manage my finances I used at least four apps. I needed to track spending, get
 
 - **Imports real files** (CSV, XLSX and PDF), detects the bank and the type from the content, removes duplicates and flags which months are missing. Screenshots of statements and card bills are read by AI.
 - **Categorizes** with keyword rules and with the user's own history, comparing the whole description. Before reclassifying existing entries, it shows what would change.
-- **Splits expenses** by person or group, imports from Splitwise and matches the same expense across two connected accounts.
+- **Splits expenses** by person or group, imports from Splitwise and matches the same expense across two connected accounts. You pick the person from a list, and each split option already says who owes how much.
 - **Shows the month** on a dashboard, with an optional AI analysis (Gemini or Claude).
 - **Looks ahead:** infers upcoming card instalments, detects recurring bills for the user to confirm and forecasts the current month and the next two.
 - **Tracks investments**: portfolio, dividends and interest, exchange rates, and a 0 to 100 score for income from stocks and REITs, built on open data from CVM, Brazil's securities regulator.
@@ -49,14 +49,14 @@ It does not recommend buying or selling. It does not ask for bank passwords. It 
 
 Claude Code wrote the code; I decided what to build and checked the result with tests and with the app open. The stack is Flask and SQLAlchemy on the backend, SQLite, both on my computer during development and on the live server; the app is also ready for Postgres. The frontend is plain HTML, CSS and JavaScript, with Chart.js for the charts. PDFs are read with pdfplumber and spreadsheets with pandas.
 
-In numbers, as of the December 2026 version:
+In numbers, as of the January 2027 version:
 
 | | |
 |---|---|
-| Documented business rules | 92 |
-| Automated checks in the test suite | 1,537, all passing |
+| Documented business rules | 93 |
+| Automated checks in the test suite | 1,542, all passing |
 | Python modules | 33 |
-| Commits between Jul 14 and Dec 31, 2026 | 125, of which 119 co-authored by Claude |
+| Commits between Jul 14, 2026 and Jan 2, 2027 | 127, of which 121 co-authored by Claude |
 
 The history starts with the app already working, so the commit counts do not cover the beginning.
 

@@ -20,7 +20,7 @@ Para cuidar das minhas finanças, eu usava pelo menos quatro apps. Precisava aco
 
 - **Importa arquivos reais** (CSV, XLSX e PDF), identifica banco e tipo pelo conteúdo, remove duplicatas e avisa quais meses estão faltando. Prints de extrato e de fatura são lidos por IA.
 - **Categoriza** com regras por palavra-chave e com o histórico de quem usa, comparando a descrição inteira. Antes de reclassificar o que já foi lançado, mostra o que mudaria.
-- **Divide despesas** por pessoa ou grupo, importa o Splitwise e cruza o mesmo gasto entre duas contas conectadas.
+- **Divide despesas** por pessoa ou grupo, importa o Splitwise e cruza o mesmo gasto entre duas contas conectadas. A pessoa é escolhida numa lista, e cada opção de rateio já diz quem deve quanto.
 - **Mostra o mês** em um painel, com uma análise opcional por IA (Gemini ou Claude).
 - **Olha para a frente:** deduz as parcelas futuras do cartão, detecta contas que se repetem para a pessoa confirmar e estima o mês atual e os dois seguintes.
 - **Acompanha investimentos**: carteira, proventos, câmbio e um score de 0 a 100 para a renda de ações e FIIs, com dados abertos da CVM.
@@ -49,14 +49,14 @@ Não recomenda compra nem venda. Não pede senha de banco. Não tem cadastro abe
 
 O Claude Code escreveu o código; eu decidi o que construir e conferi o resultado com testes e com o app aberto. A pilha é Flask e SQLAlchemy no backend, SQLite, no meu computador durante o desenvolvimento e no servidor que está no ar; o app também está preparado para Postgres. O frontend é HTML, CSS e JavaScript sem framework, com Chart.js nos gráficos. Os PDFs são lidos com pdfplumber e as planilhas com pandas.
 
-Em números, na versão de dezembro de 2026:
+Em números, na versão de janeiro de 2027:
 
 | | |
 |---|---|
-| Regras de negócio documentadas | 92 |
-| Verificações na suíte de testes | 1.537, todas passando |
+| Regras de negócio documentadas | 93 |
+| Verificações na suíte de testes | 1.542, todas passando |
 | Módulos Python | 33 |
-| Commits entre 14/07 e 31/12/2026 | 125, dos quais 119 com o Claude como coautor |
+| Commits entre 14/07/2026 e 02/01/2027 | 127, dos quais 121 com o Claude como coautor |
 
 O histórico começa com o app já funcionando, então os números de commits não contam o início.
 
