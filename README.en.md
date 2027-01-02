@@ -18,7 +18,7 @@ To manage my finances I used at least four apps. I needed to track spending, get
 
 ## What it does
 
-- **Imports real files** (CSV, XLSX and PDF), detects the bank and the type from the content, removes duplicates and flags which months are missing. Screenshots of statements and card bills are read by AI. On iPhone, you can send the file straight from the bank app with an Apple Shortcut.
+- **Imports real files** (CSV, XLSX and PDF), detects the bank and the type from the content, removes duplicates and flags which months are missing. Screenshots of statements and card bills are read by AI. On iPhone, you can send the file straight from the bank app with an Apple Shortcut. If you stop halfway, your edits are kept for 7 days so you can finish later.
 - **Categorizes** with keyword rules and with the user's own history, comparing the whole description. Before reclassifying existing entries, it shows what would change.
 - **Splits expenses** by person or group, imports from Splitwise and matches the same expense across two connected accounts. You pick the person from a list, and each split option already says who owes how much.
 - **Shows the month** on a dashboard, with an optional AI analysis (Gemini or Claude).
@@ -53,10 +53,10 @@ In numbers, as of the January 2027 version:
 
 | | |
 |---|---|
-| Documented business rules | 94 |
-| Automated checks in the test suite | 1,555, all passing |
-| Python modules | 34 |
-| Commits between Jul 14, 2026 and Jan 2, 2027 | 128, of which 122 co-authored by Claude |
+| Documented business rules | 95 |
+| Automated checks in the test suite | 1,567, all passing |
+| Python modules | 35 |
+| Commits between Jul 14, 2026 and Jan 2, 2027 | 129, of which 123 co-authored by Claude |
 
 The history starts with the app already working, so the commit counts do not cover the beginning.
 

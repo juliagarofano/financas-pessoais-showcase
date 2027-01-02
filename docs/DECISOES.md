@@ -112,6 +112,11 @@ Cada decisão com o motivo e o preço.
 **Motivo:** o Atalho da Apple não tem a sessão do app. Uma chave que só entrega arquivo limita o estrago se ela vazar, e a conferência antes de lançar continua valendo.
 **Preço:** é uma entrada sem login a mais para proteger, e o arquivo fica no servidor até ser importado.
 
+## 23. Importação pela metade salva sozinha, no servidor
+
+**Motivo:** um botão "salvar" só ajuda quem lembra de tocar, e guardar no celular não permitiria terminar no computador.
+**Preço:** lançamentos ainda não confirmados passam a ficar no banco de dados por alguns dias.
+
 ## Segurança
 
 - Login e cadastro por convite, com limite de tentativas.
@@ -119,6 +124,7 @@ Cada decisão com o motivo e o preço.
 - Política de conteúdo restritiva e cabeçalhos de segurança.
 - Cookies `HttpOnly`, `SameSite=Lax` e, em produção, `Secure`.
 - O envio pelo Atalho usa uma chave por pessoa, guardada só como hash, com limite de tentativas. O que chega espera confirmação e é apagado em 7 dias.
+- Uma importação não confirmada fica guardada por até 7 dias, visível só para a própria conta, e some junto com o arquivo.
 - Arquivo enviado é apagado depois da importação. Guardar um arquivo que o app não soube ler só acontece com autorização explícita.
 - Consentimento versionado e exclusão de conta.
 - Recuperação de senha por link de uso único (1 hora), com o token guardado só como hash. A troca encerra as outras sessões.

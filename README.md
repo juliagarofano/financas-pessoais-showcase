@@ -18,7 +18,7 @@ Para cuidar das minhas finanças, eu usava pelo menos quatro apps. Precisava aco
 
 ## O que ele faz
 
-- **Importa arquivos reais** (CSV, XLSX e PDF), identifica banco e tipo pelo conteúdo, remove duplicatas e avisa quais meses estão faltando. Prints de extrato e de fatura são lidos por IA. No iPhone, dá para mandar o arquivo direto do app do banco por um Atalho da Apple.
+- **Importa arquivos reais** (CSV, XLSX e PDF), identifica banco e tipo pelo conteúdo, remove duplicatas e avisa quais meses estão faltando. Prints de extrato e de fatura são lidos por IA. No iPhone, dá para mandar o arquivo direto do app do banco por um Atalho da Apple. Quem para no meio continua depois: os ajustes ficam guardados por 7 dias.
 - **Categoriza** com regras por palavra-chave e com o histórico de quem usa, comparando a descrição inteira. Antes de reclassificar o que já foi lançado, mostra o que mudaria.
 - **Divide despesas** por pessoa ou grupo, importa o Splitwise e cruza o mesmo gasto entre duas contas conectadas. A pessoa é escolhida numa lista, e cada opção de rateio já diz quem deve quanto.
 - **Mostra o mês** em um painel, com uma análise opcional por IA (Gemini ou Claude).
@@ -53,10 +53,10 @@ Em números, na versão de janeiro de 2027:
 
 | | |
 |---|---|
-| Regras de negócio documentadas | 94 |
-| Verificações na suíte de testes | 1.555, todas passando |
-| Módulos Python | 34 |
-| Commits entre 14/07/2026 e 02/01/2027 | 128, dos quais 122 com o Claude como coautor |
+| Regras de negócio documentadas | 95 |
+| Verificações na suíte de testes | 1.567, todas passando |
+| Módulos Python | 35 |
+| Commits entre 14/07/2026 e 02/01/2027 | 129, dos quais 123 com o Claude como coautor |
 
 O histórico começa com o app já funcionando, então os números de commits não contam o início.
 

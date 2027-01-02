@@ -238,13 +238,20 @@ Foram 12 verificações novas e, de novo, quebrei cada correção de propósito.
 
 **O que mudou.** Um Atalho da Apple entrega o arquivo ao servidor com uma chave própria de cada pessoa. A chave só serve para enviar. O arquivo espera na tela Importar e nada é lançado sem conferência; se não for importado, é apagado em 7 dias. O envio foi testado no navegador, com dados inventados; o atalho ainda não foi montado num iPhone.
 
+## 24. Continuar uma importação parada no meio (02/01)
+
+**Problema.** Precisei parar no meio de uma importação. As categorias, descrições e divisões que eu tinha ajustado só existiam na tela aberta, e o iPhone recarrega o app quando quer.
+
+**O que pedi.** Poder salvar a importação e continuar depois.
+
+**O que mudou.** O app salva sozinho enquanto a pessoa ajusta, e a tela Importar oferece continuar ou descartar. Vale por 7 dias, também em outro aparelho, e o que entrou no app nesse meio tempo volta desmarcado para não duplicar. Foi testado no navegador em tamanho de celular, ainda não num iPhone.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Guardar a importação pela metade, para continuar depois | Se o iPhone recarrega o app no meio, os ajustes se perdem | Médio |
 | **Now** | Observability e métricas de produto | Saber se o app está no ar, se quem usa consegue importar e quantas categorias sugeridas são aceitas sem troca | Maior |
 | **Next** | Notificação no celular quando lançarem uma despesa com você | Hoje a pessoa só descobre se abrir o app | Médio |
 | **Next** | A cada extrato importado, conferir se o que estava agendado saiu | Um lançamento futuro que não se confirmou continua no app como gasto | Médio |
