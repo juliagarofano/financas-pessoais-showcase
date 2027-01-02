@@ -236,7 +236,7 @@ Foram 12 verificações novas e, de novo, quebrei cada correção de propósito.
 
 **O que pedi.** Conseguir incluir o Garo direto a partir do app do banco.
 
-**O que mudou.** Um Atalho da Apple entrega o arquivo ao servidor com uma chave própria de cada pessoa. A chave só serve para enviar. O arquivo espera na tela Importar e nada é lançado sem conferência; se não for importado, é apagado em 7 dias. O envio foi testado no navegador, com dados inventados; o atalho ainda não foi montado num iPhone.
+**O que mudou.** Um Atalho da Apple entrega o arquivo ao servidor com uma chave própria de cada pessoa. A chave só serve para enviar. O arquivo espera na tela Importar e nada é lançado sem conferência; se não for importado, é apagado em 7 dias. Depois montei o atalho no meu iPhone e o extrato chegou direto do app do banco. No uso, pedi que o atalho também abrisse o Garo depois do envio, para não sobrar um passo manual.
 
 ## 24. Continuar uma importação parada no meio (02/01)
 
@@ -244,7 +244,7 @@ Foram 12 verificações novas e, de novo, quebrei cada correção de propósito.
 
 **O que pedi.** Poder salvar a importação e continuar depois.
 
-**O que mudou.** O app salva sozinho enquanto a pessoa ajusta, e a tela Importar oferece continuar ou descartar. Vale por 7 dias, também em outro aparelho, e o que entrou no app nesse meio tempo volta desmarcado para não duplicar. Foi testado no navegador em tamanho de celular, ainda não num iPhone.
+**O que mudou.** O app salva sozinho enquanto a pessoa ajusta, e a tela Importar oferece continuar ou descartar. Vale por 7 dias, também em outro aparelho, e o que entrou no app nesse meio tempo volta desmarcado para não duplicar. Foi testado no navegador em tamanho de celular, e o aviso de importação pela metade apareceu no meu iPhone.
 
 ## 25. Duas fichas para a mesma pessoa (02/01)
 

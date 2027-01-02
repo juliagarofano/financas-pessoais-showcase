@@ -56,7 +56,7 @@ In numbers, as of the January 2027 version:
 | Documented business rules | 96 |
 | Automated checks in the test suite | 1,576, all passing |
 | Python modules | 36 |
-| Commits between Jul 14, 2026 and Jan 2, 2027 | 132, of which 126 co-authored by Claude |
+| Commits between Jul 14, 2026 and Jan 2, 2027 | 133, of which 127 co-authored by Claude |
 
 The history starts with the app already working, so the commit counts do not cover the beginning.
 
