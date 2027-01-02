@@ -20,7 +20,7 @@ Para cuidar das minhas finanças, eu usava pelo menos quatro apps. Precisava aco
 
 - **Importa arquivos reais** (CSV, XLSX e PDF), identifica banco e tipo pelo conteúdo, remove duplicatas e avisa quais meses estão faltando. Prints de extrato e de fatura são lidos por IA. No iPhone, dá para mandar o arquivo direto do app do banco por um Atalho da Apple. Quem para no meio continua depois: os ajustes ficam guardados por 7 dias.
 - **Categoriza** com regras por palavra-chave e com o histórico de quem usa, comparando a descrição inteira. Antes de reclassificar o que já foi lançado, mostra o que mudaria.
-- **Divide despesas** por pessoa ou grupo, importa o Splitwise e cruza o mesmo gasto entre duas contas conectadas. A pessoa é escolhida numa lista, e cada opção de rateio já diz quem deve quanto.
+- **Divide despesas** por pessoa ou grupo, importa o Splitwise e cruza o mesmo gasto entre duas contas conectadas. A pessoa é escolhida numa lista, e cada opção de rateio já diz quem deve quanto. Cadastros repetidos da mesma pessoa podem ser juntados.
 - **Mostra o mês** em um painel, com uma análise opcional por IA (Gemini ou Claude).
 - **Olha para a frente:** deduz as parcelas futuras do cartão, detecta contas que se repetem para a pessoa confirmar e estima o mês atual e os dois seguintes.
 - **Acompanha investimentos**: carteira, proventos, câmbio e um score de 0 a 100 para a renda de ações e FIIs, com dados abertos da CVM.
@@ -53,10 +53,10 @@ Em números, na versão de janeiro de 2027:
 
 | | |
 |---|---|
-| Regras de negócio documentadas | 95 |
-| Verificações na suíte de testes | 1.567, todas passando |
-| Módulos Python | 35 |
-| Commits entre 14/07/2026 e 02/01/2027 | 130, dos quais 124 com o Claude como coautor |
+| Regras de negócio documentadas | 96 |
+| Verificações na suíte de testes | 1.576, todas passando |
+| Módulos Python | 36 |
+| Commits entre 14/07/2026 e 02/01/2027 | 132, dos quais 126 com o Claude como coautor |
 
 O histórico começa com o app já funcionando, então os números de commits não contam o início.
 

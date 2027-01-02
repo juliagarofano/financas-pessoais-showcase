@@ -246,6 +246,14 @@ Foram 12 verificações novas e, de novo, quebrei cada correção de propósito.
 
 **O que mudou.** O app salva sozinho enquanto a pessoa ajusta, e a tela Importar oferece continuar ou descartar. Vale por 7 dias, também em outro aparelho, e o que entrou no app nesse meio tempo volta desmarcado para não duplicar. Foi testado no navegador em tamanho de celular, ainda não num iPhone.
 
+## 25. Duas fichas para a mesma pessoa (02/01)
+
+**Problema.** No celular, o saldo mostrava um valor a receber e a divisão aberta pelo grupo dizia que estava tudo quitado. Eram dois cadastros da mesma pessoa, e o grupo usava o que não estava conectado. A tela de Divisão também abria o detalhe lá no fim, longe de onde eu tocava.
+
+**O que pedi.** Uma ordem que fizesse sentido na tela e que o cadastro repetido fosse resolvido.
+
+**O que mudou.** O detalhe da pessoa abre logo abaixo do saldo dela. Quando há dois cadastros com o mesmo nome, o app avisa e junta se a pessoa confirmar. O que foi lançado no cadastro solto depois do aceite passa para a outra conta. Foi testado no navegador com dados inventados, ainda não num iPhone.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.

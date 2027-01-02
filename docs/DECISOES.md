@@ -117,6 +117,11 @@ Cada decisão com o motivo e o preço.
 **Motivo:** um botão "salvar" só ajuda quem lembra de tocar, e guardar no celular não permitiria terminar no computador.
 **Preço:** lançamentos ainda não confirmados passam a ficar no banco de dados por alguns dias.
 
+## 24. Juntar cadastros só quando a pessoa pede
+
+**Motivo:** nomes iguais não garantem que seja a mesma pessoa, e a junção muda o histórico.
+**Preço:** enquanto ninguém toca no aviso, o saldo continua dividido.
+
 ## Segurança
 
 - Login e cadastro por convite, com limite de tentativas.
