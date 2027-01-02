@@ -230,13 +230,21 @@ Foram 12 verificações novas e, de novo, quebrei cada correção de propósito.
 
 **O que mudou.** Os quatro lugares onde se divide (lançamento novo, gasto já lançado, importação e despesa provisória) passaram a usar a mesma peça. Cada opção já diz quanto a outra pessoa te deve, com o nome dela. Porcentagem e valor exato ficam em "Mais opções". As telas foram conferidas no navegador, com dados inventados; no aparelho ainda falta.
 
+## 23. Mandar o extrato direto do app do banco (02/01)
+
+**Problema.** O app do banco oferece salvar ou compartilhar o extrato, e o Garo, que é um app web, não aparece nessa lista no iPhone. Era salvar o arquivo, abrir o Garo e procurar o arquivo de novo.
+
+**O que pedi.** Conseguir incluir o Garo direto a partir do app do banco.
+
+**O que mudou.** Um Atalho da Apple entrega o arquivo ao servidor com uma chave própria de cada pessoa. A chave só serve para enviar. O arquivo espera na tela Importar e nada é lançado sem conferência; se não for importado, é apagado em 7 dias. O envio foi testado no navegador, com dados inventados; o atalho ainda não foi montado num iPhone.
+
 ## Now, next, later
 
 Priorizo comparando o impacto nas minhas metas com o esforço de desenvolvimento. Uma meta atual é não investir muito dinheiro no projeto.
 
 | Quando | Item | Por que importa | Esforço |
 |---|---|---|---|
-| **Now** | Resto das correções do uso no iPhone: mandar o extrato direto do app do banco | É onde o app é usado no dia a dia, e agora por mais de uma pessoa | Médio |
+| **Now** | Guardar a importação pela metade, para continuar depois | Se o iPhone recarrega o app no meio, os ajustes se perdem | Médio |
 | **Now** | Observability e métricas de produto | Saber se o app está no ar, se quem usa consegue importar e quantas categorias sugeridas são aceitas sem troca | Maior |
 | **Next** | Notificação no celular quando lançarem uma despesa com você | Hoje a pessoa só descobre se abrir o app | Médio |
 | **Next** | A cada extrato importado, conferir se o que estava agendado saiu | Um lançamento futuro que não se confirmou continua no app como gasto | Médio |

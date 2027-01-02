@@ -107,12 +107,18 @@ Cada decisão com o motivo e o preço.
 **Motivo:** o nome digitado criava um contato novo a cada grafia. Escolhendo numa lista, a despesa cai na pessoa certa.
 **Preço:** para dividir com alguém de fora da lista é preciso criar o grupo antes, e na importação isso significa sair da tela sem confirmar.
 
+## 22. Envio pelo celular com chave só de entrada, sem lançar nada
+
+**Motivo:** o Atalho da Apple não tem a sessão do app. Uma chave que só entrega arquivo limita o estrago se ela vazar, e a conferência antes de lançar continua valendo.
+**Preço:** é uma entrada sem login a mais para proteger, e o arquivo fica no servidor até ser importado.
+
 ## Segurança
 
 - Login e cadastro por convite, com limite de tentativas.
 - Proteção CSRF em toda requisição que altera dados.
 - Política de conteúdo restritiva e cabeçalhos de segurança.
 - Cookies `HttpOnly`, `SameSite=Lax` e, em produção, `Secure`.
+- O envio pelo Atalho usa uma chave por pessoa, guardada só como hash, com limite de tentativas. O que chega espera confirmação e é apagado em 7 dias.
 - Arquivo enviado é apagado depois da importação. Guardar um arquivo que o app não soube ler só acontece com autorização explícita.
 - Consentimento versionado e exclusão de conta.
 - Recuperação de senha por link de uso único (1 hora), com o token guardado só como hash. A troca encerra as outras sessões.
